@@ -82,7 +82,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 8001414682;0098580600;;Scheibe d82/D100x4 PVC-U;GE;SP1
 8001332218;0098581600;;Scheibe 19,5/32x6 Neopr. Cr65 schwarz;GE;SP1
 1910367731;0098601410;;Absperrventil AR 1/2;EU;SP5
-1910367734;0098601500;;Faltenbalg V6-272 fuer ZB Daempfer;EU Ticket;SP5
+1910367734;0098601500;;Faltenbalg V6-272 für ZB Dämpfer;EU Ticket;SP5
 1910207108;0098602350;;Presse 500 A C1;GE;SP1
 1910367738;0098602420;;Manometer R100-1;EU Ticket;SP5
 1910207109;0098602500;;Faltenbalg Nr.604839;GE;SP1
@@ -127,7 +127,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 8001292878;0098819800;;Federteller TW160 35x14x55;EU Ticket;SP5
 8001292879;0098820800;;Federteller TW160 35x11x55;EU Ticket;SP5
 1910207122;0098821140;;Druckfeder 139x5,85x2,5/7;EU;SP5
-1910367805;0098821500;;Blattfeder fuer NC-Plattform;EU Ticket;SP5
+1910367805;0098821500;;Blattfeder für NC-Plattform;EU Ticket;SP5
 1910207123;0098824400;;Zugfeder 350x24x3,2/100;GE;SP1
 1910367807;0098825140;;Druckfeder 160x55x10/12,5;GE;SP1
 1910367809;0098825400;;Zugfeder 88x21,2x3,2/19;GE;SP1
@@ -172,7 +172,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910367873;0099009030;;Steckverbinder rund Abgew. 7-polig M16;GE;SP1
 1910367874;0099010030;;Drehgeber 2x1000 IMP.;EU Ticket;SP5
 1910367876;0099016030;;Drehgeber 2x1024 Imp.HTL Aderendhuelsen;GE;SP1
-8000920997;0099017030;;Drehmomentstuetze fuer Drehgeber 36x25;EU Ticket;SP5
+8000920997;0099017030;;Drehmomentstütze für Drehgeber 36x25;EU Ticket;SP5
 1910207141;0099101050;;Zylinderschloss Schliessweg A-B;AE;SP6
 1910367879;0099105070;;LED Anzeige SAZ/NSK35;EU;SP5
 1910367880;0099106070;;LED Anzeige NSK35;AE;SP6
@@ -251,16 +251,16 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910367997;0099272080;;Rastschalter Schlüsselumschalter;GE;SP1
 1910207187;0099274080;;Rastschalter 3S 3OE;GE;SP1
 1910365949;0099276080;;Stromstoßschalter 24 Volt 2 Schliesser;GE;SP1
-1910207188;0099291190;;Tastplatte fuer ET28;GE;SP1
-1910207189;0099292190;;Haltefeder fuer ET28;GE;SP1
+1910207188;0099291190;;Tastplatte für ET28;GE;SP1
+1910207189;0099292190;;Haltefeder für ET28;GE;SP1
 1910207190;0099298070;;Federhebel;AE;SP6
 1910368004;0099299070;;Anschlussabdeckkappe;GE;SP1
 1910209129;0099301010;;"Schlüssel Schließung:6337.381 XN1""A""";GE;SP1
 1910367625;0099301222;;BK Heizung;AE;SP6
 1910207191;0099301520;;Druckknopftaster 1001 S1 A;GE;SP1
-1910207192;0099301590;;Starter fuer Leuchtstoffl. 4-22W ST151;GE;SP1
+1910207192;0099301590;;Starter für Leuchtstoffl. 4-22 W ST151;GE;SP1
 1910368010;0099301620;;Lampe 24V 2W F9;AE;SP6
-1910207193;0099302590;;Starter fuer Leuchtstoffl. 4-66W ST111;GE;SP1
+1910207193;0099302590;;Starter für Leuchtstoffl. 4-66 W ST111;GE;SP1
 1910207194;0099303080;;Trafo 1Ph Eten 650;GE;SP1
 1910207195;0099304010;;Schlüssel BKS;AE;SP6
 1910207196;0099305010;;Schlüssel Stahl;GE;SP1
@@ -337,7 +337,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910365938;0099370440;;Feste Bruecke FBI 10-6;EU Ticket;SP5
 1910564068;0099377620;;Glimmlampe 220V E14 ERG;GE;SP1
 1910207236;0099380010;;Vorrechtschlüssel;GE;SP1
-1910207237;0099397010;;Glasscheibe fuer Schl. Kasten;GE;SP1
+1910207237;0099397010;;Glasscheibe für Schlüsselkasten;GE;SP1
 1910368109;0099399010;;Schlüsselkasten;EU;SP5
 1910207238;0099501750;;Ventilator Typ1550;GE;SP1
 1910363464;0099501800;;Magnet 40V Vierkant-Hubmagnet;GE;SP1
@@ -348,7 +348,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207241;0099505750;;Ventilator L160 D;GE;SP1
 1910207242;0099505820;;Magnetschalter Gmum16;GE;SP1
 1910367630;0099506700;;Betriebsstundenzaehler;EU;SP5
-1910368118;0099506750;;Haube fuer Typ L 160D;GE;SP1
+1910368118;0099506750;;Haube für Typ L 160D;GE;SP1
 1910368119;0099506820;;Dauermagnet M2 blau;GE;SP1
 1910368120;0099507820;;Dauermagnet M2 rot;GE;SP1
 1910368121;0099508010;;Schneidankerrelais J56 Max. 220V;EU;SP5
@@ -392,7 +392,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207256;0099614030;;Lochblendenschirm Rondo hellweiss 24W;EU;SP5
 1910368185;0099617010;;Fremdbelueftung mit Flansch 1000mm Kabel;GE;SP1
 1910207257;0099619010;;Ventilator f.Fahrkorb u.Schaltschrankent;GE;SP1
-1910368187;0099621010;;Schutzgitter fuer Ventilator;GE;SP1
+1910368187;0099621010;;Schutzgitter für Ventilator;GE;SP1
 1910368188;0099701020;;Klemmenleiste BK 3KRG;EU Ticket;SP5
 1910207258;0099705030;;Gehäuse CI 43E-200;EU;SP5
 1910365931;0099708110;;Federleiste pol. Durchg. AWG18;GE;SP1
@@ -667,7 +667,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910561345;unbekannt;batch4;Blinklicht Warnsignal 24V 5m EN81-20;GE;SP1
 1910561346;unbekannt;batch4;Flach-Rundkabel 10pol. 5m Pfostenverb.;GE;SP1
 1910561387;unbekannt;batch4;Drücker Tastplatte R50 50mm LED rot;GE;SP1
-1910561348;unbekannt;batch4;Einlage EEL 28 PE WSMEL Schiene 28,6mm;GE;SP1
+1910561348;unbekannt;batch4;Einlage EEL 28 PE WSMEL Schiene 28,6mm;EU;SP5
 1910561349;unbekannt;batch4;Infofeld 55x150mm Plexi Logo Brandfall;GE;SP1
 1910561388;unbekannt;batch4;Drücker Tastplatte Q32 32x32mm LED rot;GE;SP1
 1910561243;unbekannt;batch4;HILFSSCHALTER 1Ö;GE;SP1
@@ -712,7 +712,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910561383;unbekannt;batch4;Connection pkg for brake resistor 1.5mm²;GE;SP1
 1910561384;unbekannt;batch4;Control unit plug-in cegard/Lift LX, LY;GE;SP1
 1910561385;unbekannt;batch4;Sicherheitssystem Lichtschranke;EU;
-1910561343;unbekannt;batch4;PCB Türsteuerung VF5+ Relay Links;GE;SP1
+1910561343;unbekannt;batch4;PCB Türsteuerung VF5+ Relay Links;AE;SP6
 1910209132;1560441445;;ZB Parametriertableau;GE;SP3
 1910363184;1560445506;;Transistorverbinder komplett;EU;SP5
 1910561347;unbekannt;batch4;PCB Türsteuerung VF5+ Relay Rechts;GE;SP1
@@ -886,7 +886,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910561257;unbekannt;batch4;BR50-3 Bremswiderstand;EU;SP5
 1910561258;unbekannt;batch4;"7"" TFT-Display LiSY-7";GE;SP1
 8001346284;2500559;;Schraubsicherungslack rot;GE;SP1
-1910561259;unbekannt;batch4;Laufrolle oben / Selcom;EU;SP5
+1910561259;unbekannt;batch4;Laufrolle oben / Selcom;GE;SP1
 1910561260;unbekannt;batch4;ZahnriemenAT25, 45 Meter;GE;SP1
 1910209003;2700059;2700059_L;Hydrauliköl H1/RSL46 Gebinde 20L;GE;SP1
 1910362591;2700289;;Hydrauliköl P1;EU Ticket;SP5
@@ -1038,7 +1038,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910561271;unbekannt;batch4;FI-Schalter 2polig 30mA 12230;GE;SP1
 1910576697;unbekannt;;Kabelsatz Panachrome Verlängerung 4m;EU;SP5
 1910576698;unbekannt;;Fixierkit E10 Zentralstift 6mm Set;EU;SP5
-1910576699;unbekannt;;Rolle VSL Ø50/17×18 mm VU 93° Stahl;EU;SP5
+1910576699;unbekannt;;Rolle VSL Ø50/17×18 mm VU 93° Stahl;Z0;SP1
 1910576700;unbekannt;;Türlaufrolle PA6 Ø54/48/10×17,5/12,5;GE;SP1
 1910576701;unbekannt;;Einlage EKL 16 PEC 100×26,5×30 mm;EU;SP5
 1910576702;unbekannt;;Rolle VSL Ø50/10×15 mm VU 93° Stahl;EU;SP5
@@ -1446,7 +1446,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 8001292869;5065930;;Scheibe 21/33x1 DC01 C490 vz;AE;SP6
 1910363141;5066030;;Spreizniet 6;EU;SP5
 8000690263;5066060;;Faecherscheibe A8,4  Federstahl vz;AE;SP6
-8000921040;5066080;;Sicherungsscheibe S10 Federstahl vz;AE;SP6
+8000921040;5066080;;Sicherungsscheibe S10 Federstahl vz;GE;SP1
 8000690299;5066240;;Scheibe 17St vz DIN7349;EU;SP5
 8000920987;5066320;;Sicherungsscheibe S8;AE;SP6
 1910206911;5066340;;Scheibe 5,5/20x2 Vulkollan;AE;SP6
@@ -1654,7 +1654,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910512144;5131420;;Stift Combicon 4pol ger RM5,08 schraub;GE;SP1
 1910365843;5131430;;Stift Combicon 4pol ger RM5,08 adapter;AE;SP6
 1910365842;5131530;;Buchse Combicon 3pol ger RM7,62 schraub;EU;SP5
-1910363215;5131570;;Buchse Minicom 8pol ger RM3,81 schraub;GE;SP1
+1910363215;5131570;;Buchse Minicom 8pol ger RM3,81 schraub;AE;SP6
 1910365841;5131610;;Buchse Minicom 10pol ger RM3,81 schraub;GE;SP1
 1910365840;5131680;;Buchse Combicon 5pol ger RM7,62 schraub;GE;SP1
 1910365962;5131690;;Stift Combicon 3pol ger RM7,62 schraub;EU;SP5
@@ -1724,7 +1724,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207007;5152470;;Fuehrungsring 115/110x9,7 PTFE/Bronze;GE;SP1
 1910363230;5152500;;O Ring 30x3 NBR70;AE;SP6
 8000921003;5152550;;O Ring 50x3-N NBR70;GE;SP1
-8001414694;5152560;;O Ring 60x3-N NBR70;EU;SP5
+8001414694;5152560;;O Ring 60x3-N NBR70;GE;SP1
 1910207008;5152680;;T Dichtung 110/125,1x6,3 PTFE;EU;SP5
 8001332328;5152690;;Verschlussschraube G3/4 verzinkt DIN908;EU;SP5
 8001332366;5152750;;O Ring 151,77x5,33-N NBR70;GE;SP1
@@ -1754,7 +1754,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363069;5172360;;Drahtseilklemme NG16;GE;SP1
 1910209004;5172510;5172510_L;Stift 0,5-2;GE;SP1
 1910365832;5172570;;Buchse 0,5-2,0 Einzelkon.;GE;SP1
-1910365831;5172590;;Kodierstift fuer Mate N Lok;GE;SP1
+1910365831;5172590;;Kodierstift für Mate N Lok;GE;SP1
 1910362697;5172680;;Rohrklammer 25;EU;SP5
 1910363248;5172690;;Klemmenplatte A11;GE;SP1
 1910363249;5172700;;Klemmenplatte A13;EU;SP5
@@ -1810,7 +1810,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910362705;5190200;;Kugel Schmiernippel D6;GE;SP1
 1910561285;unbekannt;batch4;Ankunftsgong inkl. Lautsprecher;GE;SP1
 1910576767;unbekannt;;EQ40 Drücker quadratisch 40x40 mm;EU;SP5
-1910207019;5200570;;Schild fuer 220V;GE;SP1
+1910207019;5200570;;Schild für 220 V;GE;SP1
 1910363264;5200660;;Schild Von der Schachtwand zuruecktreten;AE;SP6
 1910207020;5200670;;Schild Personenbefoerderung verboten;EU;SP5
 1910369371;5200852;;Schild 297x52x1,5 Beschriftung n.Auftr.;EU;SP5
@@ -1839,7 +1839,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910576768;unbekannt;;Optokoppler HCPL3700 DIP8;EU;SP5
 1910363279;5210050;;Federlasche SRV 1637 Federstahl;EU;SP5
 1910207036;5210070;;Griff schwarz GRH33-4510;GE;SP1
-1910362706;5210110;;Knopf fuer Glashalteleiste;GE;SP1
+1910362706;5210110;;Knopf für Glashalteleiste;GE;SP1
 1910576769;unbekannt;;Tasterplatine 32x44 LED rot 24V;EU;SP5
 1910576770;unbekannt;;Drückerplatine Q45/Q50 LED rot;EU;SP5
 1910576771;unbekannt;;Ersatzschlüssel CH 751 PK-10-01;EU;SP5
@@ -2018,7 +2018,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 8001346062;5991520;;Flachbeutel 800x400x0,25;GE;SP1
 1910365805;5992150;;Tasche fuer Schaltplan;EU;SP5
 1910362730;5992300;;Eprom Box 98x60x14;EU;SP5
-1910207094;5992520;;Tasche fuer Diagnosegeraet 1;GE;SP1
+1910207094;5992520;;Tasche für Diagnosegerät 1;GE;SP1
 1910362731;5992600;;Tasche fuer TCI/TCM Tester;EU;SP5
 1910561239;unbekannt;batch4;Gateway für Aufzugsnotruf IPG141-4G;GE;SP1
 1910561293;unbekannt;batch4;Lichtgitter Set Panachrome+,10mm,3D;GE;SP1
@@ -2058,10 +2058,10 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363292;6000226380;;Aufzugseil DRAKO 180 B 6x25 FEC bk D18;EU Ticket;SP5
 1910364555;60010004455;;ZB Seilsicherung;GE;SP1
 1910208138;60010009229;;Schienenöl VG150;GE;SP1
-1910368431;60100001122;;Einfuehrhilfe fuer Schiene T70;AE;SP6
+1910368431;60100001122;;Einführhilfe für Schiene T70;AE;SP6
 1910208141;60100006073;;Kehrschaufel Metallweiß;GE;SP1
 1910208142;60100006075;;Kokosbesen kurzer Griff;GE;SP1
-1910368570;60100007605;60100007605_L;Beilage fuer Schiene T90;AE;SP6
+1910368570;60100007605;60100007605_L;Beilage für Schiene T90;AE;SP6
 1910364024;60100007982;;Fuehrungsschiene T89/B l=2,5m S275JR;EU;SP5
 1910208143;60100008248;;ZB Duebel M16 Durchsteckanker;AE;SP6
 1910364025;60100009046;;ZB Schachtgrubenleiter einteilig;EU Ticket;SP5
@@ -2124,7 +2124,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910564056;60230002593_L;;ZB GB Rad sperrbar mit Bremse B16S-1.40;AE;SP6
 1910561457;60230002595;;ZB GB Wippe sperrbar ohne Spannung;EU;SP5
 1910364120;60230002691;;ZB Seilhaltebuegel 265x55 GB;EU Ticket;SP5
-1910368588;60230002832;60230002832_L;ZB Rutschkupplung fuer Sicherheitsseil;AE;SP6
+1910368588;60230002832;60230002832_L;ZB Rutschkupplung für Sicherheitsseil;AE;SP6
 1910364130;60230002889;60230002889_L;ZB Nachruestsatz f.Positionsschalter GB;AE;SP6
 1910364132;60230005459;;ZB Begrenzer;EU;SP5
 1910363447;60230008127;;Achse D 25 x 76;GE;SP1
@@ -2177,7 +2177,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910564094;60240000005;;Reibbelag;GE;SP1
 1910564095;60240000059;;Seilrille;GE;SP1
 1910564096;60240000061;;Kurvenscheibe;GE;SP1
-1910564097;60240000081;;Koppel fuer Seilbremse;GE;SP1
+1910564097;60240000081;;Koppel für Seilbremse;GE;SP1
 1910564098;60240000088;;Lagerschale;GE;SP1
 1910368595;60240000092;;ZB Begrenzer GBTK 6024-300S;EU Ticket;SP5
 1910363485;60240000147;;Achse D35x56;EU;SP5
@@ -2213,7 +2213,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364190;60250009404;;Magnetband Absolutkop. 63m;GE;SP1
 1910364191;60250009406;;Einhaengewinkel Magnetband PDS-Kopierung;GE;SP1
 1910364192;60250009407;;ZB Anbauteile Magnetband PDS-Kopierung;EU Ticket;SP5
-1910364194;60250009411;;ZB Halter fuer Magnetband;AE;SP6
+1910364194;60250009411;;ZB Halter für Magnetband;AE;SP6
 1910364196;60250009412;;Magnetband PDS-Kop. L.n.Auftrag;EU Ticket;SP5
 1910364197;60250009418;;Inkrementalgeber 500 Impulse;EU Ticket;SP5
 1910364198;60250009435;;Winkel Endschalteranbau EvoF;AE;SP6
@@ -2245,7 +2245,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910362794;6025008240;;ZB Verstellplatte RH INI;EU;SP5
 1910362795;6025009240;;ZB Verstellplatte LH INI;EU;SP5
 1910362796;6025009410;;ZB Kurvenanbau TCS25;AE;SP6
-1910207342;6025022160;;ZB Magnet fuer ZSE Kopierungsanbau FK;GE;SP1
+1910207342;6025022160;;ZB Magnet für ZSE Kopierungsanbau FK;GE;SP1
 1910363535;6025023160;;ZB Schachtfahne 9-12 704mm;GE;SP1
 1910363380;6025024160;;ZB Schachtfahne 13-20 704mm;EU Ticket;SP5
 1910363381;6025025160;;ZB Schachtfahne 21-30 704mm;EU Ticket;SP5
@@ -2278,7 +2278,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363442;6025113160;;Schachtfahne 3 704mm;AE;SP6
 1910363444;6025114160;;Schachtfahne 4 704mm;AE;SP6
 1910363450;6025115160;;Schachtfahne 5 704mm;AE;SP6
-1910363452;6025116160;;Schachtfahne 6 704mm;AE;SP6
+1910363452;6025116160;;Schachtfahne 6 704mm;EU;SP5
 1910363405;6025117160;;Schachtfahne 7 704mm;AE;SP6
 1910363453;6025118160;;Schachtfahne 8 704mm;AE;SP6
 1910363560;6025122160;;Schachtfahne 2 216mm;EU;SP5
@@ -2320,7 +2320,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363454;6025908520;;Scheibe 4,5x30x2,5;EU;SP5
 1910362812;6025908990;;Strebe 280x25x2;EU;SP5
 1910362813;6025961980;;Winkel 70mm lang;EU;SP5
-1910364214;60290009344;;Buerste MINK Flex-System FBL1330-K10;GE;SP1
+1910364214;60290009344;;Bürste MINK Flex-System FBL1330-K10;GE;SP1
 1910364217;60300003507;;Gummielement 80x80x50;GE;SP1
 1910363595;60300009201;;Gewindebolzen Drehimpulsgeber M16;EU;SP5
 1910363596;60300009202;;Gewindebolzen Drehimpulsgeber M12;EU;SP5
@@ -2352,7 +2352,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910362821;6030010400;;ZB Bremsteil;EU;SP5
 1910207356;6030014900;;ZB Maschinenoel M2 1 Ltr;GE;SP1
 8001442633;6030019110;;ZB Stuetze 650x251x5;EU Ticket;SP5
-1910362824;6030025010;;ZB Blockierungsklemme fuer Winde W149B;EU Ticket;SP5
+1910362824;6030025010;;ZB Blockierungsklemme für Winde W149B;EU Ticket;SP5
 1910362825;6030026010;;ZB Blockierungsklemme 135;EU Ticket;SP5
 1910362826;6030027010;;ZB Blockierungsklemme 90;EU;SP5
 1910207358;6030027900;;ZB Mehrzweckfett F1 Kartusche 400 g;GE;SP1
@@ -2462,7 +2462,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910368626;6032908520;;Distanzscheibe D170/d100;EU;SP5
 1910207390;6032912980;;Scheibe D170x22 6x18;GE;SP1
 1910207391;6032913980;;Seilschutztraeger W191;AE;SP6
-1910364621;60330002718;;Dichtungssatz fuer W263 und W263B;GE;SP4
+1910364621;60330002718;;Dichtungssatz für W263 und W263B;GE;SP4
 1910207392;6033000400;;ZB Bremsbacke SO30;EU;SP5
 1910364231;60330004937;;ZB Umruestsatz fuer W263;EU;SP5
 1910362896;6033006250;;ZB Lagerbuchse 100x115x120;AE;SP6
@@ -2476,7 +2476,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 8001346171;6033458432;;Treibscheibenkranz W263C D800xb160 zxd;GE;SP4
 8001346172;6033467430;;Treibscheibenkranz W263C D700xb180 zxd;EU Ticket;SP2
 1910363513;6033900950;;Dichtung Gehäusedeckel SO3;AE;SP6
-1910363514;6033901950;;Dichtung fuer Flanschlager SO3;GE;SP1
+1910363514;6033901950;;Dichtung für Flanschlager SO3;GE;SP1
 8001332389;6033902960;;Seilschutzbuegel 335x200x5;EU;SP5
 8001346173;6033903900;;Halteschraube Gleitlager M16x39.5;EU;SP5
 1910363516;6033903950;;Gehäusedichtung für Schneckengehäuse;AE;SP6
@@ -2887,7 +2887,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363095;6075012400;;ZB Fanghebel;EU;SP5
 1910363097;6075013400;;ZB Fanghebel D20;AE;SP6
 1910368427;6075014400;;ZB Verbindungshebel;EU Ticket;SP5
-1910363101;6075028400;;ZB Ausloesehebel fuer Fangrahmen;GE;SP1
+1910363101;6075028400;;ZB Auslösehebel für Fangrahmen;GE;SP1
 1910363963;6075301320;;Achse D20x85;GE;SP1
 1910363964;6075303320;;Achse D42x150;GE;SP1
 1910363103;6075411400;;Winkelhebel 168x120x5;GE;SP1
@@ -2933,8 +2933,8 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364657;60900001161;;ZB Klappschuerze TB 800 bis TB 1100;EU;SP5
 1910364663;60900001163;;Wippe fuer Klappschuerze;EU;SP5
 1910364664;60900001170;;Ankerplatte fuer Klappschuerze;EU;SP5
-1910364666;60900001171;;Magnethalteblech fuer Klappschuerze;GE;SP1
-1910364667;60900001172;;Gewebeschuerze fuer Klappschuerze;EU Ticket;SP5
+1910364666;60900001171;;Magnethalteblech für Klappschürze;GE;SP1
+1910364667;60900001172;;Gewebeschürze für Klappschürze;EU Ticket;SP5
 1910364668;60900001173;;Klemmenleiste f. Klappschuerze 900x12x3;EU Ticket;SP5
 1910364669;60900001243;;Versteifung Klappschuerze;EU Ticket;SP5
 1910209263;60900001291_L;;ZB Hakenriegel L S8 IP54 Ex;GE;SP1
@@ -2954,7 +2954,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364288;60900002852;;Winkel S8 Schachtwand;GE;SP1
 1910364673;60900002853;;Winkel S8 Schwelle;AE;SP6
 1910364289;60900002878;;ZB Führung Glastürblatt SA 41,31;GE;SP1
-1910364687;60900003163;;ZB Befestigungsteile fuer Zargensatz;GE;SP1
+1910364687;60900003163;;ZB Befestigungsteile für Zargensatz;GE;SP1
 1910364290;60900003875;;ZB Führung für Türblatt   (leicht);GE;SP1
 1910364693;60900004133;;Kurvenblech Edelstahl S8;EU Ticket;SP5
 1910364682;60900004140;;ZB Notentriegelung S8 SA101;AE;SP6
@@ -2963,7 +2963,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364696;60900005627;;ZB Wagen schnell M2Z M2T S12;EU;SP5
 1910364293;60900005672;;ZB Hakenriegel L S12;AE;SP6
 1910364688;60900005704;;ZB Türblatt L TB900 TH2000 S12K12 vz LA;EU;SP5
-1910364294;60900005714;;Bruecke fuer Schalter AZ 061K T 18;GE;SP1
+1910364294;60900005714;;Kontaktbrücke für Schalter AZ 061K T 18;GE;SP1
 1910208187;60900005715;;Schalter AZ 061K T 18;GE;SP1
 1910364689;60900005743;;ZB Türblatt R TB900 TH2000 S12K12 vz LA;EU;SP5
 1910364690;60900005797;;ZB Türblatt R TB900 TH2000 S12K12 edel;EU;SP5
@@ -2979,13 +2979,13 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364694;60900007139;;ZB Spreizschwert R Umbau Haushahn TSS72S;EU Ticket;SP5
 1910364710;60900007613;;ZB Verriegelung Ex L;EU Ticket;SP5
 1910364298;60900007614;;ZB Verriegelung Ex R;EU Ticket;SP5
-1910364697;60900007914;;ZB Spreizschwert R kurz fuer K12;GE;SP1
-1910364698;60900007915;;ZB Spreizschwert L kurz fuer K12;GE;SP1
-1910208191;60900008024;;Gegenrolle fuer Spreizschwert K12;AE;SP6
+1910364697;60900007914;;ZB Spreizschwert rechts kurz für K12;GE;SP1
+1910364698;60900007915;;ZB Spreizschwert links kurz für K12;GE;SP1
+1910208191;60900008024;;Gegenrolle für Spreizschwert K12;AE;SP6
 1910364723;60900008033;;Verriegelungsstueck f. K12 Verriegelung;EU;SP5
 1910364300;60900008034;;Sicherungsblech f. Verriegelungsst. K12;EU Ticket;SP5
 1910364701;60900008035;;Brueckenhalter f. Spreizschwert K12;EU Ticket;SP5
-1910364301;60900008037;;ZB Befestigungswinkel L fuer Schwert K12;EU Ticket;SP5
+1910364301;60900008037;;ZB Befestigungswinkel links Schwert K12;EU Ticket;SP5
 1910208193;60900008103;;ZB Verriegelung IP20 Links;GE;SP1
 1910208194;60900008104;;ZB Verriegelung IP20 Rechts;GE;SP1
 1910364728;60900008179;;ZB Befestigungswinkel R fuer Schwert K12;EU;SP5
@@ -2997,24 +2997,24 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364303;60900008843;;ZB Führung für Türblatt S8 SA100;GE;SP1
 1910364305;60900008926;;ZB Hakenriegel R S8 mit Gewicht;EU;SP5
 1910364730;60900008984;;Blechschwenkarm TB 1000 bis 1100;EU;SP5
-1910208196;60900009204;;ZB Rolle D26 fuer FK-Tuerverriegelung;GE;SP1
+1910208196;60900009204;;ZB Rolle D26 für FK-Türverriegelung;GE;SP1
 1910364306;60900009262;;ZB Dreikantsteckschluessel M5 535 lang;GE;SP1
 1910364307;60900009340;;ZB Führung für Türblatt S12;GE;SP1
-1910208197;60900009362;;BT Blech Schachtgrube fuer Abstand 150mm;GE;SP1
+1910208197;60900009362;;BT Schachtgrubenblech für Abstand 150 mm;GE;SP1
 1910364040;60900009388;;ZB Spreizschwert L Umbau mit M2TS4;GE;SP1
 1910364041;60900009389;;ZB Spreizschwert R Umbau mit M2TS4;GE;SP1
 1910364308;60900009405;;ZB Führung für Türblatt S8 K8 A;GE;SP1
 1910208198;60900009435;;ZB Fuehrungsprofil Glas SA18 DB;GE;SP1
 1910364309;60900009473;;ZB Tuerblatt einschalig S8 A L;EU Ticket;SP5
 1910364310;60900009474;;ZB Tuerblatt einschalig S8 A R;EU Ticket;SP5
-1910364043;60900009475;;Bolzen fuer Gegenrolle S8/K8 A;GE;SP1
+1910364043;60900009475;;Bolzen für Gegenrolle S8/K8 A;GE;SP1
 1910364044;60900009477;;Gewindebolzen Gegenfuehrung S8/K8 A;GE;SP1
 1910364311;60900009491;;ZB Tuerblatt schnell L K8 A;EU Ticket;SP5
 1910364312;60900009492;;ZB Tuerblatt langsam L K8 A;EU Ticket;SP5
 1910364314;60900009494;;ZB Tuerblatt schnell R K8 A;EU Ticket;SP5
 1910364316;60900009495;;ZB Tuerblatt langsam R K8 A;EU Ticket;SP5
 1910364731;60900009500;;ZB Seilhalter M2Z M4TZ S8 A;EU Ticket;SP5
-1910364732;60900009501;;Schuerze fuer Schwelle S8 A;EU Ticket;SP5
+1910364732;60900009501;;Schürze für Schwelle S8 A;EU Ticket;SP5
 1910368661;60900009525;;ZB Tuerblattsatz S8A;EU;SP5
 1910364317;60900009529;;ZB Tuerblattsatz K8 A;EU;SP5
 1910364319;60900009622;;ZB Hakenriegel L S8 A IP54/EX;GE;SP1
@@ -3038,32 +3038,32 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364744;60900010344;;Türmitnehmer 2-2;GE;SP1
 1910364329;60900010355;;ZB Einbau-Gong G03 24 Volt;EU;SP5
 1910209237;6090001430;;ZB Laufrolle;AE;SP6
-1910047520;6090002250;;ZB Flanschlager fuer Gehaenge K8;GE;SP1
-1910368428;6090002430;;ZB Nabenkoerper fuer Laufrolle;AE;SP6
+1910047520;6090002250;;ZB Flanschlager für Gehänge K8;GE;SP1
+1910368428;6090002430;;ZB Nabenkörper für Laufrolle;AE;SP6
 1910364068;6090003240;;ZB Führung für Türblattsatz K1/S1;GE;SP1
-1910207509;6090003250;;ZB Umlenkung fuer Gehaenge K8;GE;SP1
-1910207510;6090003700;;ZB Hubmagnet 40V fuer Gehaenge K7;GE;SP1
-1910209140;6090004700;;ZB Hubmagnet 180V fuer Gehaenge K7;GE;SP1
+1910207509;6090003250;;ZB Umlenkung für Gehänge K8;GE;SP1
+1910207510;6090003700;;ZB Hubmagnet 40 V für Gehänge K7;GE;SP1
+1910209140;6090004700;;ZB Hubmagnet 180 V für Gehänge K7;GE;SP1
 1910363143;6090005240;;ZB Führungsstück für Türblatt;GE;SP1
 1910364070;6090005590;;ZB Spreizschwert L 617;EU;SP5
 1910363636;6090006120;;ZB Schliessgewicht S4;EU Ticket;SP5
-1910047223;6090006240;;ZB Fuehrung fuer Tuerblatt;GE;SP1
+1910047223;6090006240;;ZB Führung für Türblatt;GE;SP1
 1910207511;6090006420;;ZB Seilrolle D84 2x3,2 für M3TK;GE;SP1
 1910363144;6090007240;;ZB Führung für Türblattsatz K5/K7;GE;SP1
-1910363637;6090008240;;ZB Fuehrung fuer Gehaenge M2ZK5;GE;SP1
+1910363637;6090008240;;ZB Führung für Gehänge M2ZK5;GE;SP1
 1910363638;6090008420;;ZB Laufrolle D40;GE;SP1
 1910209238;6090009010;;ZB Hakenriegel L S1;EU;SP5
-1910363639;6090009240;;ZB Fuehrung fuer Gehaenge K5;GE;SP1
+1910363639;6090009240;;ZB Führung für Gehänge K5;GE;SP1
 1910207512;6090009420;;ZB LaufrolleD=40 Lf D=50 m.Sr.;GE;SP1
-1910207513;6090009560;;ZB Mitnehmer L fuer Gehaenge S5/S7;GE;SP1
+1910207513;6090009560;;ZB Mitnehmer links für Gehänge S5/S7;GE;SP1
 1910209239;6090010010;;ZB Hakenriegel R S1;EU;SP5
 1910207514;6090010420;;Laufrolle D40;EU;SP5
 1910047584;6090010430;;ZB Laufrolle D60 ohne Seilrille;GE;SP1
-1910368662;6090010560;;ZB Mitnehmer R fuer Gehaenge M2TS7;GE;SP1
+1910368662;6090010560;;ZB Mitnehmer rechts für Gehänge M2TS7;GE;SP1
 1910564004;6090010660;;Steuergerät Fahrkorbtür M2TD4/M2ZD4;AE;SP6
 1910363145;6090011400;;ZB Riegelhebel fuer Hakenriegel S1;EU;SP5
 1910047585;6090011430;;ZB Laufrolle D60 mit Seilrille;GE;SP1
-1910207516;6090011560;;ZB Mitnehmer fuer Gehaenge S4;GE;SP1
+1910207516;6090011560;;ZB Mitnehmer für Gehänge S4;GE;SP1
 1910363149;6090012240;;ZB Führung für Türblatt K8/S8;GE;SP1
 1910207517;6090012420;;ZB Laufrolle D60 Flachrille;GE;SP1
 1910364077;6090012430;;ZB Zahnriemenscheibe;GE;SP1
@@ -3082,11 +3082,11 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910209240;6090016900;;ZB Abstreifer für Türblattaufhängung;GE;SP1
 1910207526;6090017160;;ZB Magnetspreizschwert R Gehaenge K1/K7;GE;SP1
 1910207527;6090017420;;ZBLaufrolleS7/K7 D70 LF60 o.Sr;GE;SP1
-1910564105;6090017560;;ZB Mitnehmer fuer Gehaenge S4;AE;SP6
-1910207528;6090017590;;ZB Riegel L fuer Gehaenge M2TS4;GE;SP1
+1910564105;6090017560;;ZB Mitnehmer für Gehänge S4;AE;SP6
+1910207528;6090017590;;ZB Riegel links für Gehänge M2TS4;GE;SP1
 1910207529;6090018240;;ZB Glastürführung S8;GE;SP1
 1910207530;6090018420;;ZB Seilrolle D80 1x3,2;GE;SP1
-1910207531;6090018590;;ZB Riegel R fuer Gehaenge M2TS4;GE;SP1
+1910207531;6090018590;;ZB Riegel rechts für Gehänge M2TS4;GE;SP1
 1910364084;6090018900;;ZB Bürste für Türblattsatz S1/K1;GE;SP1
 1910209242;6090020010;;ZB Hakenriegel R 2-teilig M2TS7;GE;SP1
 1910363153;6090020420;;ZB Seilrolle D65 1x3,2;GE;SP1
@@ -3107,7 +3107,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207536;6090027420;;ZB Seilrolle D53 1x3,2;GE;SP1
 1910364090;6090028420;;ZB Seilrolle SET D65;GE;SP1
 1910364091;6090029010;;ZB TMS Umbausatz 220V L;EU;SP5
-1910356638;6090029420;;ZB Mitnehmerrolle fuer Hakenriegel S8;AE;SP6
+1910356638;6090029420;;ZB Mitnehmerrolle Ø40x20 Hakenriegel S8;AE;SP6
 1910364092;6090029550;;ZB Rollenplatte 200 schnell L S8/K8;AE;SP6
 1910364093;6090030550;;ZB Rollenplatte 200 schnell R S8/K8;EU;SP5
 1910364094;6090031550;;ZB Rollenplatte 300 schnell L S8/K8;EU;SP5
@@ -3121,9 +3121,9 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910356509;6090039010;;ZB Hakenriegel L S8;AE;SP6
 1910364101;6090039550;;ZB Rollenplatte 600 schnell S8/K8;GE;SP1
 1910356438;6090040010;;ZB Hakenriegel R M2TS8;GE;SP1
-1910363160;6090040160;;ZB Spreizschwert L fuer Gehaenge K5;GE;SP1
+1910363160;6090040160;;ZB Spreizschwert links für Gehänge K5;GE;SP1
 1910364102;6090040550;;ZB Rollenplatte 650 schnell S8/K8;AE;SP6
-1910363649;6090041160;;ZB Spreizschwert R fuer Gehaenge M2TK5;GE;SP1
+1910363649;6090041160;;ZB Spreizschwert rechts Gehänge M2TK5;GE;SP1
 1910364104;6090041550;;ZB Rollenplatte 700 schnell S8/K8;AE;SP6
 1910364105;6090042550;;ZB Rollenplatte 250 schnell L S8/K8;EU;SP5
 1910364106;6090043550;;ZB Rollenplatte 250 schnell R S8/K8;AE;SP6
@@ -3155,32 +3155,32 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207543;6090077130;;"ZB Türblatt L TB=800mm; TH= 2000mm";GE;SP1
 1910207545;6090079130;;"ZB Türblatt L TB=900mm; TH=2000mm";EU Ticket;SP5
 1910207546;6090080130;;"ZBTürb.Rlaby.TB=900;TH=2000";AE;SP6
-1910363668;6090082980;;ZB Seilhalter fuer Gehaenge K8;GE;SP1
+1910363668;6090082980;;ZB Seilhalter für Gehänge K8;GE;SP1
 1910363669;6090096980;;ZB Seilschutzblech;EU;SP5
 1910207547;6090098130;;ZBTürbl.TB900,TH2000 Labyr. Gr;EU Ticket;SP5
 1910363168;6090108990;;Winkel Lichtgitter L oben;EU Ticket;SP5
-1910364135;6090112180;;Buegel fuer Notentriegelung S4;AE;SP6
+1910364135;6090112180;;Bügel für Notentriegelung S4;AE;SP6
 1910363169;6090114990;;Winkel  Lichtgitter R oben;EU Ticket;SP5
 1910207548;6090115940;;Flachfeder 156,8x20;AE;SP6
 1910364136;6090117940;;Feder R 195x40 Sandvik 12R10;AE;SP6
-1910363170;6090118990;;Einstellteil fuer Tuerblatt S8/K8;GE;SP1
+1910363170;6090118990;;Einstellteil für Türblatt S8/K8;GE;SP1
 1910363676;6090120550;;Gewindeplatte fuer Gehaenge S7/K7;EU;SP5
-1910363677;6090122180;;Buegel fuer Gehaenge K5;GE;SP1
+1910363677;6090122180;;Bügel für Gehänge K5;GE;SP1
 1910363171;6090125550;;Gewindeplatte 92 für Türe;EU;SP5
-1910363679;6090127550;;Konsole fuer Tuerantrieb;GE;SP1
+1910363679;6090127550;;Konsole für Türantrieb;GE;SP1
 1910364142;6090140980;;Winkel 27x12x3x38;AE;SP6
-1910363671;6090146130;;Schuerze fuer Schwelle S8 QRL500-1500;EU Ticket;SP5
-1910363680;6090147130;;Schuerze fuer Schwelle S8 QRL280;EU Ticket;SP5
-1910363682;6090154130;;Schuerze fuer Schwelle K8/K9 QRL<=500;EU Ticket;SP5
-1910363673;6090157130;;Abdeckblech fuer Schalter Hakenriegel S8;AE;SP6
-1910363172;6090161980;;Halter fuer Gehaenge S7;EU Ticket;SP5
-1910207549;6090164140;;Abdeckung fuer Verriegelungsstueck S4;GE;SP1
+1910363671;6090146130;;Schürze für Schwelle S8 QRL500-1500;EU Ticket;SP5
+1910363680;6090147130;;Schürze für Schwelle S8 QRL280;EU Ticket;SP5
+1910363682;6090154130;;Schürze für Schwelle K8/K9 QRL<=500;EU Ticket;SP5
+1910363673;6090157130;;Abdeckblech für Schalter Hakenriegel S8;AE;SP6
+1910363172;6090161980;;Halter für Gehänge S7;EU Ticket;SP5
+1910207549;6090164140;;Abdeckung für Verriegelungsstück S4;GE;SP1
 1910363173;6090176980;;Winkel fuer Gehaenge S8 305,4x100x8;EU;SP5
 1910363174;6090177980;;Winkel fuer Gehaenge S8 360,4x100x8;EU;SP5
-1910363688;6090179980;;Brueckentraeger L fuer Gehaenge K8;GE;SP1
-1910363689;6090180980;;Brueckentraeger R fuer Gehaenge M2TK8;GE;SP1
+1910363688;6090179980;;Brückenträger links für Gehänge K8;GE;SP1
+1910363689;6090180980;;Brückenträger rechts für Gehänge M2TK8;GE;SP1
 1910363175;6090182980;;Winkel fuer Tuerantrieb;EU;SP5
-1910363681;6090184980;;Lasche fuer Spreizschwert;AE;SP6
+1910363681;6090184980;;Lasche für Spreizschwert;AE;SP6
 1910363176;6090193980;;Seilhalter fuer Gehaenge M2Z/M4TZK8 A;EU;SP5
 1910364154;6090201240;;Führungsstück   93 SHORE;GE;SP1
 1910363177;6090202510;;Lagerhuelse 12,2x25x22,8;GE;SP1
@@ -3195,9 +3195,9 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207551;6090401500;;Buchse 20,2x36x27,8;GE;SP1
 1910207552;6090403500;;Buchse mit Bund D22,5xd15,2x14,5;GE;SP1
 1910207553;6090404420;;Mitnehmerrolle D40/d27/d22x32;GE;SP1
-1910363704;6090405410;;Kurve fuer Gehaenge K5;GE;SP1
+1910363704;6090405410;;Kurve für Gehänge K5;GE;SP1
 1910363186;6090405420;;Mitnehmerrolle D40/d27/d22x17;GE;SP1
-1910363691;6090406420;;Gegenrolle fuer Spreizschwert;AE;SP6
+1910363691;6090406420;;Gegenrolle für Spreizschwert;AE;SP6
 1910363187;6090407500;;Buchse 12x28x15,5;AE;SP6
 1910207555;6090408430;;Zahnriemenscheibe D120mm#;EU;SP5
 1910364165;6090408920;;Lagerbolzen 32xM10xD10;AE;SP6
@@ -3205,25 +3205,25 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364166;6090410420;;Rolle 10xd5,1;AE;SP6
 1910363693;6090410430;;Keilriemenscheibe 105,6x25x20;EU;SP5
 1910364168;6090410920;;Nietbolzen D10/15x29,6;GE;SP1
-1910364169;6090411430;;Zahnriemenscheibe fuer Gehaenge K5/K7;GE;SP1
+1910364169;6090411430;;Zahnriemenscheibe für Gehänge K5/K7;GE;SP1
 1910363694;6090412430;;Keilrippenscheibe EX 102,5x25x20;AE;SP6
 1910207557;6090414430;;Keilrippenscheibe IP54 177,5x25x20;GE;SP1
 1910363696;6090415430;;Keilrippenscheibe IP54 153,5x25x20;GE;SP1
 1910363697;6090418430;;Zahnriemenscheibe fuer Gehaenge K8;EU;SP5
-1910363707;6090428400;;Hebel fuer Schwert;GE;SP1
+1910363707;6090428400;;Hebel für Schwert, Gehänge M4TZ K8;GE;SP1
 1910364173;6090454920;;Lagerbolzen M10/D10;EU Ticket;SP5
 1910364174;6090466920;;Bolzen fuer Verriegelung K8;EU;SP5
 1910364175;6090469920;;Bolzen 33,5xRD10;EU;SP5
 1910363710;6090901140;;Isolationsgummi h28;EU;SP5
 1910364178;6090901900;;Einstellschraube 18,5x12;GE;SP1
 1910048531;6090901960;;Gummi U Profil L 70mm;GE;SP1
-1910363190;6090902280;;Sicherungsblech fuer Gehaenge S5/S7;EU Ticket;SP5
+1910363190;6090902280;;Sicherungsblech für Gehänge S5/S7;EU Ticket;SP5
 1910207558;6090902920;;Exzenterbolzen M10x50;EU;SP5
 1910363191;6090902970;;Winkel 30x20x3x25;EU Ticket;SP5
 1910363192;6090903900;;Spindel 158,5xD16xd8;GE;SP1
 1910207559;6090903920;;Verschlussbolzen D10x30;GE;SP1
 1910363706;6090903930;;Scheibe M5x35x5;EU;SP5
-1910209144;6090904910;;Mutter fuer Gehaenge K5;GE;SP1
+1910209144;6090904910;;Mutter für Gehänge K5;GE;SP1
 1910207560;6090904920;;Verschlussbolzen D10x30 mit B.;EU;SP5
 1910207561;6090906510;;Distanzrohr D12/d5,5x27;AE;SP6
 1910363716;6090908930;;Sicherungsblech M2T K8 DX51D+Z275-N-A;EU;SP5
@@ -3238,7 +3238,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207563;6090915970;;Lasche Hakenriegel S8;GE;SP1
 1910363720;6090915980;;Klemmstueck 80x14x5;EU Ticket;SP5
 1910363714;6090917240;;Fuehrungsstange fuer Spreizschwert K8;EU;SP5
-1910356793;6090918510;Hauer batch;Huelse fuer Hakenriegel S8;GE;SP1
+1910356793;6090918510;Hauer batch;Hülse für Hakenriegel S8, S12, S8A;GE;SP1
 1910363195;6090920160;;Kurve mechanische Zusatzverriegelung;AE;SP6
 1910364193;6090920920;;Gewindebolzen M12x48,5;EU Ticket;SP5
 1910363196;6090923160;;Entriegelungsstange;EU;SP5
@@ -3250,15 +3250,15 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363729;6090954590;;Buegel fuer Gehaenge M2ZK8;EU;SP5
 1910363210;6090955590;;Verriegelungsstueck Gehaenge K8A;GE;SP1
 1910363211;6090956590;;Winkel 2x20x82;EU;SP5
-1910368429;6090958980;;Hutprofil fuer Gehaenge K5;EU Ticket;SP5
-1910363739;6090973980;;Lasche fuer Zargensatz S8;GE;SP1
+1910368429;6090958980;;Hutprofil für Gehänge K5;EU Ticket;SP5
+1910363739;6090973980;;Lasche für Zargensatz S8;GE;SP1
 1910363740;6090974980;;Klemmenplatte fuer Gehaenge S8/K8;EU;SP5
 1910363212;6090975980;;Winkel 70x60x5x25;EU Ticket;SP5
 1910363216;6090978980;;Winkel fuer Querprofil K8/K8A;EU;SP5
 1910363218;6090982980;;Winkel 65x40x4x115;EU Ticket;SP5
 1910364737;60920002712;;ZB Zentralseil Türbreite 800 mm;EU Ticket;SP5
 1910368667;60920002901;;Edelstahlprofil Schwelle M2Z Tür;EU Ticket;SP5
-1910208199;60920005079;;ZB Rolle fuer Antrieb;GE;SP1
+1910208199;60920005079;;ZB Rolle für Antrieb;GE;SP1
 1910208200;60920005536;;Zugfeder M2Z S12 TB700-TB900;GE;SP1
 1910364211;60920005679;;ZB Drahtseil M2Z S12 TB900;EU Ticket;SP5
 1910364212;60920005683;;ZB Drahtseil M2Z S12 TB800;EU Ticket;SP5
@@ -3272,7 +3272,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364749;60920009272;;Laufschiene fuer Gehaenge M2ZK8 A;EU;SP5
 1910364219;60920009295;;ZB Laufrolle D100 S9_K9;EU Ticket;SP5
 1910364220;60920009311;;Buchse Laufrolle S9_K9;EU Ticket;SP5
-1910364221;60920009363;;ZB Laufrolle D50 fuer Schwelle S9;GE;SP1
+1910364221;60920009363;;ZB Laufrolle D50 für Schwelle S9;GE;SP1
 1910368669;60920009405;60920009405_L;ZB Hakenriegel S9 L;EU;SP5
 1910368672;60920009406;60920009406_L;ZB Hakenriegel S9 R;EU;SP5
 1910208204;60920009452;;Gegenrolle D= 23,3mm;GE;SP1
@@ -3320,26 +3320,26 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364762;60920010001;;Auslösehebel für Schnecke D6;EU Ticket;SP5
 1910364360;60920010008;;ZB Schloss f. Schürze S11 Southco links;GE;SP1
 1910364361;60920010019;;Entriegelungshebel Schwert mit Trapez;GE;SP1
-1910363732;6092001162;;ZB Spirallitzenseil fuer Gehaenge S5/S7;EU Ticket;SP5
-1910207565;6092001420;;ZB Umlenkrolle fuer Gehaenge M2ZS4;AE;SP6
+1910363732;6092001162;;ZB Spirallitzenseil für Gehänge S5/S7;EU Ticket;SP5
+1910207565;6092001420;;ZB Umlenkrolle für Gehänge M2ZS4;AE;SP6
 1910363746;6092004160;;ZB Seil TB800 M2ZS4;EU;SP5
 1910207566;6092007160;;ZB Seil TB1100 M2ZS4;GE;SP1
-1910207567;6092058980;;ZB Seilklemme fuer Gehaenge M2ZS4;AE;SP6
+1910207567;6092058980;;ZB Seilklemme für Gehänge M2ZS4;AE;SP6
 1910363747;6092076110;;ZB Schwelle M2ZS8 QRL<=500;EU;SP5
 1910363748;6092086110;;ZB Schwelle SA18 M2ZK8 QRL<=500;EU;SP5
 1910363220;6092138980;;Befestigungswinkel 342,5x135,5x6;EU Ticket;SP5
-1910363224;6092203250;;Flanschlager fuer Gehaenge M2ZK7;EU Ticket;SP5
-1910363225;6092204250;;Flanschlager fuer Gehaenge M2ZK5;GE;SP1
+1910363224;6092203250;;Flanschlager für Gehänge M2ZK7;EU Ticket;SP5
+1910363225;6092204250;;Flanschlager für Gehänge M2ZK5;GE;SP1
 1910363745;6092406430;;Zahnscheibe 18 H075;EU Ticket;SP5
 1910364262;6092903900;;Schraube M6x53;EU;SP5
 1910363229;6092904510;;Distanzstueck 40x9x3,5;GE;SP1
 1910364264;6092906920;;Gewindebolzen M8x45;GE;SP1
 1910363759;6092908450;;Laufschiene fuer Gehaenge M2ZK8/S8;EU;SP5
-1910363762;6092928980;;Brueckenhalter fuer Gehaenge S4/D4;EU Ticket;SP5
-1910363749;6093001162;;ZB Spirallitzenseil fuer Gehaenge S1/K1;EU Ticket;SP5
-1910364268;6093001420;;ZB Rolle fuer Gehaenge K1/S1;GE;SP1
-1910209244;6093001560;;ZB Mitnehmer fuer Gehaenge S1;GE;SP1
-1910363763;6093002980;;ZB Seilklemme fuer Gehaenge;AE;SP6
+1910363762;6092928980;;Brückenhalter für Gehänge S4/D4;EU Ticket;SP5
+1910363749;6093001162;;ZB Spirallitzenseil für Gehänge S1/K1;EU Ticket;SP5
+1910364268;6093001420;;ZB Rolle für Gehänge K1/S1;GE;SP1
+1910209244;6093001560;;ZB Mitnehmer für Gehänge S1;GE;SP1
+1910363763;6093002980;;ZB Seilklemme für Gehänge;AE;SP6
 1910363241;6093201500;;Buchse M10x17x22;AE;SP6
 1910363242;6093202500;;Buchse 11x32x17,5;GE;SP1
 1910364272;6093301920;;Exzenterbolzen M12x37;GE;SP1
@@ -3357,18 +3357,18 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364772;60940006480;;Seilhalter R M2T S12;EU Ticket;SP5
 1910208220;60940009218;Hauer batch;ZB Türantrieb Anbau M2T K12;GE;SP1
 1910364364;60940009257;;Adapterblech Lichtgitter an Türblatt;EU;SP5
-1910208221;60940009282;;ZB Umruestsatz Magnet fuer Zuhaltung K12;GE;SP1
+1910208221;60940009282;;ZB Umrüstsatz Magnet für Zuhaltung K12;GE;SP1
 1910364365;60940009283;;Magnet 50N D22 L11,5 M4;EU;SP5
 1910364777;60940009291;;ZB Notentriegelungsueberwachung M2T S8 L;EU Ticket;SP5
 1910368675;60940009306;;Laufschiene fuer Gehaenge M2TS8 A R;EU;SP5
 1910364366;60940009316;;ZB Halter Verriegelungsstueck M2T S8 A;EU;SP5
 1910208222;60940009321;;ZB Hakenriegel L S8 A Verr.Stueck IP20;AE;SP6
 1910364367;60940009322;;ZB Hakenriegel R S8 A Verr.Stueck IP20;AE;SP6
-1910364779;60940009323;;ZB Seilhalter fuer Gehaenge S8 A;AE;SP6
+1910364779;60940009323;;ZB Seilhalter für Gehänge S8 A;AE;SP6
 1910364780;60940009324;;ZB Notentriegelung M2T S8 A L;GE;SP1
 1910364782;60940009325;;ZB Notentriegelung M2T S8 A R;GE;SP1
 1910364783;60940009340;;ZB Notentriegelungsueberwachung M2T S8 R;EU Ticket;SP5
-1910364368;60940009354;;Winkel fuer Schwelle M2T/M4TZ S8 A;GE;SP1
+1910364368;60940009354;;Winkel für Schwelle M2T/M4TZ S8 A;GE;SP1
 1910364789;60940009355;;ZB Schwelle M2T/M4TZ S8 A QRL<=500;EU;SP5
 1910364790;60940009368;;ZB Seilhalter M4TZ S8 A IP54 EX;EU;SP5
 1910364791;60940009369;;ZB Seilhalter M4TZ S8 A IP20;EU Ticket;SP5
@@ -3376,7 +3376,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364375;60940009393;;ZB Hakenriegel mit Gewicht R S8 A IP20;AE;SP6
 1910364377;60940009407;;Schaltnocken;EU;SP5
 1910364801;60940009415;;Verriegelungsstueck M2T/M4TZ S8 A L IP54;EU Ticket;SP5
-1910364295;60940009508;;Halter fuer Puffer M4TZK8 A;EU Ticket;SP5
+1910364295;60940009508;;Halter für Puffer M4TZK8 A;EU Ticket;SP5
 1910364805;60940009534;;ZB Schwelle M4TZ QRL1500 Schacht;EU;SP5
 1910364809;60940009582;;Schwellenprofil E900;EU Ticket;SP5
 1910368673;60940009587;;ZB Schwelle R M2TS8 A SA18;EU Ticket;SP5
@@ -3391,12 +3391,12 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910208228;60940009814;;ZB Hakenriegel und Verrieglung S11R;GE;SP1
 1910207568;6094001420;;ZB Seilrolle D69 1x3,2;AE;SP6
 1910207569;6094006420;;ZB Druckrolle;EU Ticket;SP5
-1910209245;6094009420;;ZB Umlenkrolle fuer Gehaenge M2TS4;GE;SP1
+1910209245;6094009420;;ZB Umlenkrolle für Gehänge M2TS4;GE;SP1
 1910207570;6094010160;;ZB Notentriegelung 4 mm Dreik.;GE;SP1
-1910207571;6094014160;;ZB Notentriegelung L fuer Gehaenge S4;GE;SP1
-1910207572;6094015160;;ZB Notentriegelung R fuer Gehaenge M2TS4;GE;SP1
-1910207573;6094016160;;ZB Notentriegelung fuer Gehaenge S5/S7;GE;SP1
-1910364304;6094019240;;ZB Fuehrung fuer Edelstahlschwelle M2TK8;EU Ticket;SP5
+1910207571;6094014160;;ZB Notentriegelung links für Gehänge S4;GE;SP1
+1910207572;6094015160;;ZB Notentriegelung rechts Gehänge M2TS4;GE;SP1
+1910207573;6094016160;;ZB Notentriegelung für Gehänge S5/S7;GE;SP1
+1910364304;6094019240;;ZB Führung für Edelstahlschwelle M2TK8;EU Ticket;SP5
 1910363754;6094020240;;ZB Fuehrung Edelstahlschwelle M4TZK8;EU Ticket;SP5
 1910363766;6094021240;;ZB Fuehrung SA18 M2TK8/S8;EU Ticket;SP5
 1910363756;6094022240;;ZB Fuehrungswinkel SA18 L;GE;SP1
@@ -3405,30 +3405,30 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363768;6094047990;;ZB Teleskoparm L fuer Wagen S8;EU;SP5
 1910363769;6094048990;;ZB Teleskoparm R fuer Wagen S8;EU;SP5
 1910363771;6094049990;;ZB Seilhalter Tuerblattaufhng. M4TZ S8;EU;SP5
-1910363772;6094050990;;ZB Traeger fuer Wagen S8;AE;SP6
+1910363772;6094050990;;ZB Träger für Wagen S8;AE;SP6
 1910363243;6094054990;;ZB Teleskoparm L fuer Wagen K8;EU;SP5
 1910363244;6094055990;;ZB Teleskoparm R fuer Wagen K8;EU;SP5
 1910363245;6094056990;;ZB Teleskoparm fuer Wagen K8;EU;SP5
-1910363782;6094106180;;Buegel fuer Laufschiene S5/K5/S7/K7;EU Ticket;SP5
+1910363782;6094106180;;Bügel für Laufschiene S5/K5/S7/K7;EU Ticket;SP5
 1910363246;6094197980;;Winkel L 63x60x8x115;EU;SP5
 1910362918;6094202240;;Fuehrungsstueck 40x60 mm Bekamol;EU;SP5
-1910363260;6094208250;;Flanschlager fuer Gehaenge K5;EU Ticket;SP5
+1910363260;6094208250;;Flanschlager für Gehänge K5;EU Ticket;SP5
 1910207574;6094902580;;Glasscheibe 656x156x8;EU;SP5
 1910363792;6094903540;;Seilumlenkung Türblattaufhängung S5/S7;EU Ticket;SP5
 1910207575;6094904970;;Kupplungsstueck Vulk. 85Shore;GE;SP1
-1910364318;6094906900;;Schraube M10x12 fuer Gehaenge S5/S7;EU Ticket;SP5
+1910364318;6094906900;;Schraube M10x12 für Gehänge S5/S7;EU Ticket;SP5
 1910209246;6094909160;;ZB Seil 1350 mm lang;EU;SP5
 1910363794;6094921510;;Distanzstueck fuer Gehaenge K7;EU;SP5
 1910207576;6094922920;;Bolzen D10 16x18,5;AE;SP6
 1910207577;6094928980;;Notentriegelungsstange;GE;SP1
-1910363802;6094941450;;Laufschiene fuer Gehaenge M2T/M4TZK8/S8;EU Ticket;SP5
-1910363261;6094989980;;Halter L fuer Gehaenge K8;GE;SP1
-1910363275;6094990980;;Halter R fuer Gehaenge K8;GE;SP1
-1910363277;6094991980;;Winkel fuer Wagen S8;EU Ticket;SP5
+1910363802;6094941450;;Laufschiene für Gehänge M2T/M4TZK8/S8;EU Ticket;SP5
+1910363261;6094989980;;Halter links für Gehänge K8;GE;SP1
+1910363275;6094990980;;Halter rechts für Gehänge K8;GE;SP1
+1910363277;6094991980;;Winkel für Wagen S8;EU Ticket;SP5
 1910207578;6095001160;;ZB Seil D:2mm 994mm lang;GE;SP1
 1910363791;6095002130;;ZB Türblatt L TB800;EU;SP5
 1910207579;6095002420;;ZB Gegenrolle D=26mm;GE;SP1
-1910209247;6095003160;;ZB Antriebsseil fuer Gehaenge M3TK;GE;SP1
+1910209247;6095003160;;ZB Antriebsseil für Gehänge M3TK;GE;SP1
 1910209145;6095202240;;Fuehrung;GE;SP1
 1910209146;6095901160;;Kurve;GE;SP1
 1910363806;6095902510;;Beilage 40x5x40;EU;SP5
@@ -3501,7 +3501,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207609;6102700061;;Glied E-081-1;EU;SP5
 1910207610;6102700500;;Türschliesser ATS500/35;GE;SP1
 1910207611;6102700502;;Türschliesser ATS600/35;GE;SP1
-1910363318;6102700556;;Buchse fuer Zapfband;GE;SP1
+1910363318;6102700556;;Bundbuchse für Zapfenband;GE;SP1
 1910207612;6102701250;;Verriegelungsrolle;GE;SP1
 1910207613;6102800142;;Filzeinlage Schlitzbreite 15mm;GE;SP1
 1910207614;6102800143;;Filzeinlage Schlitzbreite 5mm;EU;SP5
@@ -3515,7 +3515,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207619;6102800710;;Keilriemen endlos 10x6-900;GE;SP1
 1910363867;6102800870;;Schwellenfuehrungspfropfen;EU;SP5
 1910363325;6102802740;;Ersatzgitter fuer Mohrleuchte;EU;SP5
-1910364370;6103311020;;Dichtung fuer Manometer 1/2;AE;SP6
+1910364370;6103311020;;Dichtung für Manometer 1/2 Zoll;AE;SP6
 1910364372;6103311370;;O Ring D9 2/2,62;EU;SP5
 1910363326;6103312300;;Manometer 100 R1/4/63D;GE;SP1
 1910207620;6103316120;;Drossel Anfahr AB;EU Ticket;SP5
@@ -3547,10 +3547,10 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363860;6103318120;;Netzteil NTA 220V/Siva 1;EU Ticket;SP5
 1910363338;6103318220;;Überwachungsbaustein SIUA1;GE;SP1
 1910207628;6103318240;;Istwertgeber;EU;SP5
-1910363339;6103318330;;Vorsteuerplatte fuer LRV;EU Ticket;SP5
+1910363339;6103318330;;Vorsteuerplatte für LRV350;EU Ticket;SP5
 1910207630;6103318800;;Filtersatz;GE;SP1
 1910363340;6103318810;;Dichtungssatz LRV175-1 AB-Vorsteuerung;GE;SP1
-1910363896;6103318820;;Dichtungssatz fuer LRV350;EU Ticket;SP5
+1910363896;6103318820;;Dichtungssatz für LRV350;EU Ticket;SP5
 1910363341;6103318860;;Handpumpe N. Kat-Bl.6-710;EU Ticket;SP5
 1910363342;6103402340;;Tragschiene CL3-15;EU;SP5
 1910363343;6103601020;;Gummipolster;GE;SP1
@@ -3637,7 +3637,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 8000796543;61430003413;;ZB Seilklemme DW 14x12 SC400;EU;SP5
 8000796544;61430003414;;ZB Seilklemme DW 14x10 SC400;EU;SP5
 1910364452;61430003645;;ZB Druckarm D560 DAF380M1xx;GE;SP1
-1910364821;61430004968;;Geberwelle fuer 2 Geber DAF380M1xx;GE;SP1
+1910364821;61430004968;;Geberwelle für 2 Geber DAF380M1xx;GE;SP1
 1910368693;61430005602;61430005602_L;ZB Seilrolle D540 14x10 DAF380;GE;SP4
 8001442511;61430005604;;ZB Seilrolle D540 ZxD DAF380;EU Ticket;SP4
 1910364822;61430006106;;Seilabdeckung TS DAF380M;AE;SP6
@@ -3673,9 +3673,9 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910368700;61490000661;;Treibscheibe DAF210M1 D360 5x8 S90;GE;SP4
 1910364834;61490003212;;Deckel DAF210M_L2XX;GE;SP1
 1910368702;61490006019;;Treibscheibe DAF210L D320xB106 zxd;GE;SP4
-1910208231;61490006142;;Distanzring fuer Geberanbau D110;GE;SP1
+1910208231;61490006142;;Distanzring für Geberanbau D110;GE;SP1
 1910208232;61490006143;;Buchse zur Wellenverlaengerung;GE;SP1
-1910208233;61490006209;;ZB Umbausatz fuer Drehgeber;GE;SP1
+1910208233;61490006209;;ZB Umbausatz für Drehgeber;GE;SP1
 1910369407;61490006517;;Treibscheibe DAF210M D320xB77 zxd;EU;SP5
 1910368703;61490006519;;Treibscheibe DAF210M D360xB77 zxd;GE;SP4
 1910369408;61490006520;;Treibscheibe DAF210L D360xB106 zxd;GE;SP4
@@ -3686,7 +3686,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364488;61490009272;;ZB Leitung Motor DAF210 -RPI5,5/ 7,5;EU Ticket;SP5
 1910364489;61490009316;;Schalter DAF210 Lüftueberwachung m.GP;GE;SP1
 1910208235;61490009317;;Mikroschalter mit Befestigungsteilen;GE;SP1
-1910209264;61490009321;;ZB Umbausatz fuer Drehgeber keine TMI;GE;SP1
+1910209264;61490009321;;ZB Umbausatz für Drehgeber, keine TMI;GE;SP1
 1910364829;61490009325;;Mikroschalter für DAF210;GE;SP1
 1910368678;6149902550;;Holzunterlage 140x100x10;EU Ticket;SP5
 1910364388;61610006250;;Klappsitz 308x440mm;EU;SP5
@@ -3817,7 +3817,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364879;62310004038;;Flanschring TW45C;GE;SP1
 8000921078;62310009212;;Treibscheibe TW45B D320 zxd;GE;SP4
 8001292823;62310009216;;Treibscheibe TW45C D590x115 zxd;EU Ticket;SP5
-8001292824;62310009217;;Seilschutzbuegel TW45B D590x115;EU Ticket;SP5
+8001292824;62310009217;;Seilschutzbuegel TW45B D590x115;EU Ticket;SP1
 8000920967;62310009218;;Lagerdeckel TW45B HU;EU Ticket;SP5
 8000921008;62310009219;;ZB Hub Unit TW45B 2x7210 2RS;GE;SP1
 1910368727;62310009225;;ZB Bremsluefthebel TW45B 2x50 Nm;EU Ticket;SP5
@@ -4017,9 +4017,9 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 8000795605;62470009302;;Flanschplatte Bremse Guss;GE;SP1
 1910368903;62480000006;62480000006_L;ZB Bremsbacke SF600;GE;SP1
 8001363195;62480000043;62480000043_L;ZB Luefter SF600;EU;SP5
-8001363237;62480000049;;Bolzen fuer Rolle;GE;SP1
+8001363237;62480000049;;Bolzen für Rolle;GE;SP1
 8001363189;62480000058;;Filtermatte SF600;GE;SP1
-8001363238;62480000060;;Rolle fuer Bremse;AE;SP6
+8001363238;62480000060;;Rolle für Bremse;AE;SP6
 8001363216;62480000067;;ZB Bremsluefthebel SF600;GE;SP1
 8001363235;62480000070;;ZB Hubmagnet GH125;GE;SP1
 8001363265;62480000102;;ZB Luftstromueberwachung SF600/SF700;EU;SP5
@@ -4082,7 +4082,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364808;62510000658;;ZB Leitung Bremse PMC Korea controler 6m;GE;SP1
 1910364490;62510000709;Hauer batch;ZB Umrüstkit Scha Br Bl My PMC145-2M+L;GE;SP1
 1910369037;62510000710;;Treibscheibe PMC125L D240 - 10x6 K40;EU Ticket;SP2
-1910369038;62510000712;;Treibscheibe PMC145 L D240 11x6 K45;GE;SP6
+1910369038;62510000712;;Treibscheibe PMC145 L D240 11x6 K45;GE;SP1
 1910369040;62510000716;;Treibscheibe PMC125SO D240 4x6 K50;EU Ticket;SP2
 1910364492;62510000718;;ZB Umrüstkit Scha Br PMC145-2M+L HL;GE;SP1
 1910369019;62510000864;;Treibscheibe PMC125S D240 zxd KB74mm;EU Ticket;SP2
@@ -4157,7 +4157,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910208269;64000009242;;ZB Hakenriegel und Verrieglungsstück r;GE;SP1
 1910364855;64000009281;;Rolle WRG 100 x 27 mm;EU Ticket;SP5
 1910365038;64000009282;;Rolle WRG 150 x 38 mm;GE;SP1
-1910364545;64000009283;;Mutter fuer Gehaenge K5(schwarz);GE;SP1
+1910364545;64000009283;;Mutter für Gehänge K5 (schwarz);GE;SP1
 1910207675;6400001036;;Moebelzylinder BG s;GE;SP1
 1910364233;6400002026;;Halbzylinder Nord;GE;SP1
 1910207676;6400002036;;Moebelzylinder Sued;GE;SP1
@@ -4188,7 +4188,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207685;6452203266;;Vorsteuerventil ab komplett;EU Ticket;SP5
 1910363436;6452402056;;Rohrbruchventil o.Schalter RBV5R 1 1/2Zo;EU Ticket;SP5
 1910363437;6452403056;;Rohrbruchventil o.Schalter RBV5-R 2Zoll;EU Ticket;SP5
-1910363438;6452404076;;Ventileinsatz fuer Senkventil;EU Ticket;SP5
+1910363438;6452404076;;Ventileinsatz für Senkventil;EU Ticket;SP5
 1910363439;6452413086;;Mutter selbstdichtend;EU;SP5
 1910362852;6452421086;;Filtereinsatz 40mm;GE;SP1
 1910363441;6452424076;;Mengenregler komplett;EU Ticket;SP5
@@ -4405,7 +4405,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364957;65100009218;;ZB Leiterplatte MS2 Stockwerkmodul 48V;GE;SP1
 1910208280;65100009221;;ZB Leiterplatte MC2;GE;SP1
 1910047708;65100009223;;ZB Leiterplatte MF3;GE;SP1
-1910047809;65100009224;65100009224_L;ZB Leiterplatte MC3 Microcomputer MHC2;GE;SP1
+1910047809;65100009224;;ZB Leiterplatte MC3 Microcomputer MHC2;GE;SP1
 1910208281;65100009227;;ZB Leiterplatte DRFS;GE;SP1
 1910364958;65100009228;;ZB Leiterplatte BFS;GE;SP1
 1910364959;65100009230;;ZB Leiterplatte LK Veroderung;GE;SP1
@@ -4538,7 +4538,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910369137;65200000004;;ZB Zentraleinheit SafeLogic SI/SO B&R;GE;SP1
 1910369145;65200000005;;ZB Hubmodul Powerlink/LWL/SO B&R;GE;SP1
 1910365070;65200000006;;ZB Fahrkorbmodul Powerlink/LWL/CAN B&R;GE;SP1
-1910364597;65200000007;;ZB Schachtmodul Powerlink/SI B&R;AE;SP6
+1910364597;65200000007;;ZB Schachtmodul Powerlink/SI B&R;EU;SP5
 1910364598;65200000010;;ZB Display Power Panel 10.1 Touch B&R;GE;SP1
 1910369147;65200000013;;ZB KVE Fahrkorb-Modul TWIN4;EU Ticket;SP4
 1910364599;65200000014;;ZB KVE Schachtbox TWIN4;EU;SP5
@@ -4593,7 +4593,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363534;6534014010;;Gleichstrommotor;GE;SP1
 1910207785;6534015010;;ZB Motor K5;GE;SP1
 1910364605;65390000871;;Steuergeraet Lichtgitter Pana40 Plus 3D;EU;SP5
-1910208289;65390000877;;Netzteil fuer Lichtgitter Memco 620;GE;SP1
+1910208289;65390000877;;Netzteil für Lichtgitter Memco 620;GE;SP1
 1910208291;65390006004;;Montagefuss fuer Adapter des SR-Modul;EU;SP5
 1910207786;6539603670;;Motorschutzgeraet INT69 52A 121;GE;SP1
 1910208292;65400000018;;Leuchte Spheera LED warmweiss 3700K;AE;SP6
@@ -4655,9 +4655,9 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363563;6551023010;;ZB Riegel S2D IP65 L;EU;SP5
 1910365091;6551100050;;Deckel Plexiglas 137x113x2;EU;SP5
 1910207804;6551302500;;Rollenbuchse 8,1x22x17,5;GE;SP1
-1910363564;6551308300;;Hebelwelle EX fuer S2D-Riegel;EU Ticket;SP5
+1910363564;6551308300;;Hebelwelle EX für S2D-Riegel;EU Ticket;SP5
 1910363565;6551401940;;Tellerfeder 20x10x0,80;EU;SP5
-1910364181;6551901950;;Dichtung fuer E-Raum des S2D-Riegel EX;GE;SP1
+1910364181;6551901950;;Dichtung für E-Raum des S2D-Riegels EX;GE;SP1
 1910208301;65520000678;;ZB Halteblech;EU;SP5
 1910365103;65520009203;;Reflexions-Lichtschranke PRK 92 Ex;EU Ticket;SP5
 1910207805;6552006010;;Notbremsschalter rot;GE;SP1
@@ -4701,7 +4701,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363603;6556044010;;S1D Riegel 6556/2 SA 2K-L;EU;SP5
 1910363605;6556045010;;ZB S1D Riegel R;EU;SP5
 1910364202;6556101050;;Deckel für S1D Riegel Gehäuse;EU;SP5
-1910207824;6556901580;;Schiebefenster fuer ZB S1D Riegel;AE;SP6
+1910207824;6556901580;;Schiebefenster für ZB S1D-Riegel;AE;SP6
 1910207825;6556902580;;Steckfenster;AE;SP6
 1910365096;65570009202;;Naeherungsschalter induktiv 3Draht GW15;GE;SP1
 1910365099;65570009203;;Naeherungsschalter induktiv 2Draht GW15;GE;SP1
@@ -5415,7 +5415,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364873;65680009804;;Deckplatte 4509 110x280 S 3SM BF;EU;SP5
 1910369232;65680009819;65680009819_L;ZB Schluesselschalter A m.Q. T40;GE;SP3
 1910366658;65680009820;;ZB Leiterplatte STS2;GE;SP1
-1910366659;65680009821;;ZB Leiterplatte STS2 Schalter;AE;SP6
+1910366659;65680009821;;ZB Leiterplatte STS2 Schalter;EU;SP5
 1910366660;65680009822;;ZB Leiterplatte STS2 Relaiseing.;GE;SP1
 1910364875;65680009823;;Distanzblech Schluesselschalter;EU Ticket;SP5
 1910208401;65680009824;;ZB Schluesseltaster m.Q. Sch.A T40 C;GE;SP3
@@ -5627,7 +5627,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363713;6576072010;;Relais f.ZB Anpassungspl./Schnittstellen;EU Ticket;SP5
 1910148045;6576079010;;Relais PLC 12VDC 1W 6A;GE;SP1
 1910207926;6576080010;;Relais PLC 24VDC 1W 6A;GE;SP1
-1910365796;6576081010;;Trennplatte fuer PLC-Relais;EU Ticket;SP5
+1910365796;6576081010;;Trennplatte für PLC-Relais;EU Ticket;SP5
 1910365795;6576082010;;Steckbruecke 2pol 6mm;GE;SP1
 1910365346;65800001947;;Ersatzsortiment f.Sparschalter Ersatzt.;EU;SP5
 1910208405;65800009203;;Umbausatz Kendrion Hubmagnet;GE;SP1
@@ -5658,7 +5658,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207938;6587009010;;Magnetkurve EMT18 IP40;GE;SP1
 1910207939;6587010010;;Magnetkurve EMT18 IP54;GE;SP1
 1910363727;6587701970;;Zugstange;AE;SP6
-1910363728;6589010010;;ZB Daempfer fuer Magnetkurve;EU Ticket;SP5
+1910363728;6589010010;;ZB Dämpfer für Magnetkurve;EU Ticket;SP5
 1910363730;6589012010;;ZB Magnetkurve Ex 40V;EU;SP5
 1910207940;6591004600;;ZB Kontaktfinger;AE;SP6
 1910207941;6591008600;;ZB Stockwerkschalter;EU;SP5
@@ -5666,7 +5666,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363443;6591409410;;Kurve fuer Kopierwerk erhöht 75mm lang;EU;SP5
 1910363738;6591440430;;Kettenrad Z80;EU;SP5
 1910363742;6591601600;;Kontaktbahn 410 mm;EU Ticket;SP5
-1910364313;6591601640;;Stift fuer ZB Impulsring nach Auftrag;AE;SP6
+1910364313;6591601640;;Stift für ZB Impulsring nach Auftrag;AE;SP6
 1910207942;6591609600;;Kontaktbahn 250 mm#;EU;SP5
 1910363743;6593005980;;ZB Kurvenbefestigung;EU;SP5
 1910363750;6593035010;;Schaltkurve 6593/3;EU;SP5
@@ -5706,7 +5706,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364911;65960006112;;ZB Trägerplatte MC3 AL250;EU;SP5
 1910364912;65960006113;;ZB Traegerplatte MF3 AL250;EU;SP5
 1910364915;65960006114;;ZB Traegerplatte MF4 AL250/300;GE;SP1
-1910564133;65960006167_L;;ZB Leitung Verlaengerung Geberanschluss;GE;SP1
+1910564133;65960006167_L;;ZB Leitung Verlängerung Geberanschluss;GE;SP1
 1910366837;65960006385;;ZB Leitung Programmierung Sprache MSM2;EU;SP5
 1910564138;65960006911_L;;ZB Leitung Verlaengerung Impulsg. 9pol.;GE;SP1
 1910564028;65960007467;;ZB Stecker Bruecke Sicherheitskreis;AE;SP6
@@ -5958,8 +5958,8 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910369294;65990007407;;Deckplatte unten Siemens BDK 1800 DZS;EU;SP5
 1910365031;65990007951;;Traegerblech Leiterpl. MH4 BDK 1800 DZS;EU Ticket;SP5
 1910365032;65990007953;;Deckplatte unten BDK 1800 DZS MH4;GE;SP1
-1910365033;65990007956;;Haltewinkel fuer Akku BDK 1800 DZS;EU Ticket;SP5
-1910365034;65990009204;;Buegel fuer Zaehlereinbau BDK1800 MH4;EU Ticket;SP5
+1910365033;65990007956;;Haltewinkel für Akku BDK 1800 DZS;EU Ticket;SP5
+1910365034;65990009204;;Bügel für Zählereinbau BDK1800 MH4;EU Ticket;SP5
 1910369295;65990009207;;ZB Schalterkonsole BDK1800 MH4;GE;SP1
 1910365752;65990009238;;Gehaeuse MKA;GE;SP1
 1910365751;65990009245;;Klemmblech MKA Gehaeuse;EU Ticket;SP5
@@ -6277,7 +6277,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910208468;68100220928;;Profilhalbzylinder Fabrikat STUV;GE;SP1
 1910208469;68100220933;;Führungsschuheinlage 16 PEC WSMKL;GE;SP1
 1910365216;68100220937;;Schienenöler ETN 120/28,6;GE;SP1
-1910208470;68100220938;;Führungsschuheinlagen28,6 mm für WSMEL;GE;SP1
+1910208470;68100220938;;Führungsschuheinlagen 28,6 mm für WSMEL;GE;SP1
 1910365217;68100220949;;Führungsschuheinlage 16mm für WSMLN;GE;SP1
 1910208471;68100400037;;Steckrelais 24V 11 polig;AE;SP6
 1910365219;68100400041;;Steckrelais 14-POL.24V/DC;EU;SP5
@@ -6295,7 +6295,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910208473;68100400349;;Rollenhebelschalter;GE;SP1
 1910365224;68100400368;;Zusatzkontakt   1 Öffner 380V/10A;AE;SP6
 1910365225;68100400400;;Relais PLC-RSC-24DC;EU;SP5
-1910208474;68100400409;;Zeitrelais Multifunktion 2-Pol. klemmbar;AE;SP6
+1910208474;68100400409;;Zeitrelais Multifunktion 2-Pol. klemmbar;GE;SP1
 1910208475;68100400420;;Grenztaster 500 VAC/10 A;GE;SP1
 1910208476;68100400423;;Lichtschranke Reflexion OMRON;GE;SP2
 1910365226;68100400434;;LICHTGITTER SENDER;EU Ticket;SP5
@@ -7008,7 +7008,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910207983;6960190016;;Tastplatte C Bezeichnung E;GE;SP1
 1910207984;6960191016;;Tastplatte C Bezeichnung K;GE;SP1
 1910564161;6962101016;;Anzeigelampe 24V 1,2W;GE;SP1
-1910363799;6965001016;;Steuereinschub fuer Steuereinheit;EU Ticket;SP5
+1910363799;6965001016;;Steuereinschub für Steuereinheit;EU Ticket;SP5
 1910363800;6965003016;;Auswerteeinschub 2 Zugaenge;EU Ticket;SP5
 1910363801;6965004016;;Auswerteeinschub 2 Zugaenge T;EU Ticket;SP5
 1910207986;6968001016;;ZB Taster 1 S;GE;SP1
@@ -7215,7 +7215,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910369457;8850004184;;Lifttür-Stopper;GE;SP1
 1910369459;8850004185;;TKE Service Broschüre;AE;SP6
 1910561461;8850004186;;Aufkleber Service Notruf ENG;GE;SP1
-1910208058;8850004332;;"Wartungsabsperrung ""Ihre Sicherheit""";AE;SP6
+1910208058;8850004332;;"Wartungsabsperrung ""Ihre Sicherheit""";EU;SP5
 1910208059;8850004333;;"Wartungsabsperrung ""Aufzüge/Fahrtreppen""";EU;SP5
 1910364429;8850004356;;"Wartungsabsperrung ""Bitte Abstand halten";GE;SP1
 1910208060;8850004402;;Riegelkurve EMT 17 - 205 V DC;GE;SP1
@@ -7460,12 +7460,12 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910367878;99000000325;;Bolzen B10 h11x24;EU;SP5
 1910369523;99000000370;;ZB Gummirolle D26,5x16;GE;SP1
 8000920975;99000000569;;O Ring 65x3-N-NBR70;GE;SP1
-1910367339;99000000730;;Klemmring fuer Geber HG900;AE;SP6
+1910367339;99000000730;;Klemmring für Geber HG900;AE;SP6
 1910208766;99000000733;;Wipptaster rund 1S;EU;SP5
 1910369524;99000000764;;Stufennippel fuer M25;EU;SP5
 1910365737;99000000765;;Stufennippel fuer M20;EU;SP5
-1910365736;99000000767;;Mutter fuer Verschraubung M20x1,5 PA;GE;SP1
-1910365735;99000000768;;Mutter fuer Verschraubung M16x1,5 PA;EU Ticket;SP5
+1910365736;99000000767;;Mutter für Verschraubung M20x1,5 PA;GE;SP1
+1910365735;99000000768;;Mutter für Verschraubung M16x1,5 PA;EU Ticket;SP5
 1910365734;99000000771;;Kabelverschraubung M20x1,5 8-13 PA;GE;SP1
 8001292819;99000000772;;Kabelverschraubung M16x1,5 5-10 PA;GE;SP1
 1910366676;99000000814;;Pendelrollenlager BS2-2216-2CSW/GEN4;EU Ticket;SP5
@@ -7532,7 +7532,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910366719;99000005751;;SKT Mutter M3 04 VZ mit Klemmteil;GE;SP1
 1910367928;99000005752;;Halfenschraube M8x20;EU;SP5
 1910512168;99000006077;;Scheibenbremse 2x1250 Nm (2x207V);GE;SP1
-1910366723;99000006080;;Verschlussstopfen fuer Bohrung D10;EU Ticket;SP5
+1910366723;99000006080;;Verschlussstopfen für Bohrung D10;EU Ticket;SP5
 1910366724;99000006252;;Profilhalbzylinder Dreikant 8mm;GE;SP1
 1910367932;99000006472;;SKT Schraube M16x170 8.8 vz;EU;SP5
 1910367396;99000006499;;Gummischeibe D75x15;EU;SP5
@@ -7544,7 +7544,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910367939;99000006512;;Augenschraube BM 20x500 5.8 Ød2 25;EU;SP5
 1910367940;99000006539;;Bolzen 25h11x70x56;EU;SP5
 1910367402;99000006540;;Drahtseilklemme NG19;EU;SP5
-1910366735;99000007116;;Kabelverschraubung fuer Magnetkurve;EU Ticket;SP5
+1910366735;99000007116;;Kabelverschraubung für Magnetkurve;EU Ticket;SP5
 1910208778;99000007178;;Getriebeoel M1/1 Gebinde 1L;GE;SP1
 1910208779;99000007179;;Getriebeoel M1/1 Gebinde 4 Liter;GE;SP1
 8001332221;99000007204;;Wellendichtring CR 95x130x12 CRW1 R;GE;SP1
@@ -7730,7 +7730,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910368056;99000010305;;Gewindebolzen PT M8x20 A2-50;GE;SP1
 1910208803;99000010308;;Schluessel EMKA Nr:827;GE;SP1
 1910368057;99000010337;;Schalter Schmersal AZ 16ZVK;GE;SP1
-1910368059;99000010366;;Rollenfuerung Unterkette;AE;SP6
+1910368059;99000010366;;Rollenführung für Unterkette;AE;SP6
 1910368060;99000010394;;Flachrundschraube M8x70;EU;SP5
 1910366786;99000010407;;Schmierapparat Kunstst. Schienenkopf 16;GE;SP1
 1910367581;99000010410;;Isolationsgummi h20;GE;SP1
@@ -7858,7 +7858,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910208815;99500001262;;Taster MT56BI Symbol Türauf;GE;SP1
 1910208816;99500001263;;Taster MT56BI Symbol Alarm;GE;SP1
 1910366861;99500001271;;Beleuchtungskoerper mit LED Farbe gelb;EU Ticket;SP5
-1910366862;99500001272;;Einbau Pfeil fuer 2mm Material;GE;SP1
+1910366862;99500001272;;Einbaupfeil für 2 mm starkes Material;GE;SP1
 1910368136;99500001277;;Taster MT56BI Symbol Pfeil auf/ab;EU Ticket;SP5
 1910366865;99500001411;;Montageleuchte 2x30W;AE;SP6
 1910365716;99500001618;;Leitungsschutzschalter 16A 2pol B;EU Ticket;SP5
@@ -7928,7 +7928,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910208839;99500004062;;Klemme Reihen 2,5qmm mit Freilaufdiode;GE;SP1
 1910365709;99500004396;;Buchse Dsub 9pol im Geh.Schraubansch CA;EU;SP5
 1910365708;99500004512;;Klemme Reihen 2,5qmm mit Trennmesser;GE;SP1
-1910365707;99500004513;;Klemme Reihen 2,5 qmm fuer Bauelemente;EU Ticket;SP5
+1910365707;99500004513;;Reihenklemme 2,5 mm² für Bauelemente;EU Ticket;SP5
 1910366890;99500004518;;Hilfsschalter querliegend 3RV1901-1E;GE;SP1
 1910368173;99500004521;;Buchse Combicon 3pol ger.RM5,08 Dschraub;EU;SP5
 1910368174;99500004530;;Alarmtaster 1OE D30mm;GE;SP1
@@ -7946,7 +7946,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910208842;99500005153;;Rueckfallverzoegerer elektron. 0,1s-100h;GE;SP1
 1910327778;99500005154;;Ansprechverzoegerer elektron. 0,1s-100h;GE;SP1
 1910208843;99500005206;;Gong G03 24 Volt, 3 Dreiklang;GE;SP1
-1910366910;99500005266;;Schutzkappe fuer Leistungsschuetz 265A;EU Ticket;SP5
+1910366910;99500005266;;Schutzkappe für Leistungsschütz 265 A;EU Ticket;SP5
 1910365704;99500005268;;RC-Glied f. Schuetz Modell F 127-240VAC;EU Ticket;SP5
 1000221804;99500005308;;Leistungsschuetz 185A 3H 230VAC;AE;SP6
 1910366911;99500005435;;Schalter NBS Microprecision;GE;SP1
@@ -8004,9 +8004,9 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910366949;99500006624;;Leistungsschalter 4-polig 32A;EU Ticket;SP5
 1910366950;99500006625;;Leistungsschalter 4-polig 40A;EU Ticket;SP5
 1910366954;99500006626;;Leistungsschalter 4-polig 50A;EU Ticket;SP5
-1910208857;99500006627;;Hilfsschalter fuer NG 125N 2W;GE;SP1
-1000202813;99500006630;;Not-Aus Drehgriff fuer NG 125N;GE;SP1
-1910366959;99500006634;;Mehrfachanschlussklemme fuer NG 125N;EU Ticket;SP5
+1910208857;99500006627;;Hilfsschalter für NG125N, 2 Wechsler;GE;SP1
+1000202813;99500006630;;Not-Aus-Drehgriff für NG 125N;GE;SP1
+1910366959;99500006634;;Mehrfachanschlussklemme für NG 125N;EU Ticket;SP5
 1910368191;99500006636;;Buchse Combicon 7pol. gew RM5,08 schraub;GE;SP1
 1910367737;99500006637;;Stift Combicon 7pol gew.RM5,08 schraub;GE;SP1
 1910208858;99500006703;;Alarmtaster 1S 1OE IP54;GE;SP1
@@ -8086,7 +8086,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910209084;99500009214;;ZB Kopierung IK Sensor APD ungef 16bit;GE;SP1
 1910367021;99500009220;;Sensor Stockwerk APD;EU Ticket;SP5
 1910367022;99500009221;;Sensor Magnetschalter APD;GE;SP1
-1910367023;99500009225;;Deckel fuer Klemme UT 16;EU Ticket;SP5
+1910367023;99500009225;;Deckel für Klemme UT 16;EU Ticket;SP5
 1910367025;99500009228;;Sicherungslasttrenner NH2 3pol 690 VAC;EU Ticket;SP5
 1910367026;99500009231;;Leistungsschütz LC1F225 P7 225A 3H230VAC;AE;SP6
 1910367027;99500009232;;Leistungsschütz LC1-F225A 3H 220VDC;GE;SP1
@@ -8358,7 +8358,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910208902;99500010417;;Magnetschalter 1S M8 (Reed) mit Stecker;GE;SP1
 1910365631;99500010484;;Relais 24VDC 2Wechsler sichere Trennung;GE;SP1
 1910365630;99500010485;;Relaissockel Elesta SRD-SGR2 (ES 50);GE;SP1
-1910208903;99500010486;;Freilaufdiode fuer Relais SRD-SGR2-M03;GE;SP1
+1910208903;99500010486;;Freilaufdiode für Relais SRD-SGR2-M03;GE;SP1
 1910367233;99500010487;;Pruefklemmenblock X82/X83;GE;SP1
 1910368410;99500010505;;Buchse Power 2x4pol RM7,62/3,81 feder;EU Ticket;SP5
 1910367234;99500010508;;Sicherungseinsatz 5x20 G 2,5AT;GE;SP1
@@ -8630,7 +8630,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910367327;99500011312;;Leistungsschalter 9-12,5A BG S0;GE;SP1
 1910367328;99500011313;;Leistungsschalter 11-16A BG S0;GE;SP1
 1910367329;99500011315;;Leistungsschalter 20-25A BG S0;GE;SP1
-1910367330;99500011316;;Hilfsschalter fuer SIRIUS 3RV2. 2OE 2S;GE;SP1
+1910367330;99500011316;;Hilfsschalter für SIRIUS 3RV2, 2Ö+2S;GE;SP1
 1910208917;99500011323;;Leistungsschuetz 18A 4H 1S 1OE 220VDC;GE;SP1
 8000646018;99500011332;;Geblaese G2D146-BF02-29 mit Filter;GE;SP1
 1910367332;99500011339;;LED Montageleiste 625mm;EU Ticket;SP5
@@ -8642,7 +8642,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910367336;99500011356;;Eckteil rund Gehaeuse Kunststoff sw 25mm;GE;SP1
 1910367337;99500011357;;Klemmteil für Eckteil rund Kunststoff sw;GE;SP1
 1910368639;99500011359;;Taster VB42 blau taktil Tuer Zu;EU;SP5
-1910564196;99500011361;;Taster VB42 weiss taktil Alarm 12V;EU;SP5
+1910564196;99500011361;;Taster VB42 weiss taktil Alarm 12V;GE;SP1
 1910368640;99500011362;;Taster VB42 blau taktil Pfeil Auf;AE;SP6
 1910564197;99500011364;;Taster VB42 blau taktil Pfeil Auf/Ab;GE;SP1
 1910368641;99500011365;;Taster VB42 blau taktil Sammelbestellung;EU Ticket;SP5
@@ -9201,10 +9201,10 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363983;9998680013;;Buchse MB 1220 DU;EU;SP5
 1910369075;9998710020;;Tellerfeder 21,8x12,3x0,35;EU;SP5
 1910364495;9998710092;;Zugfeder Z-087;EU;SP5
-1910363984;9998730002;;Pendelrolle fuer Regler;GE;SP1
+1910363984;9998730002;;Pendelrolle mit Achse für Regler HJ 300;GE;SP1
 1910564200;9998730005;;Fuehrungsrolle RD 100x30;AE;SP6
 1910364497;9998730006;;Fuehrungsrolle G;GE;SP1
-1910363985;9998730009;;Pendelrolle fuer Regler 52;GE;SP1
+1910363985;9998730009;;Pendelrolle mit Achse für Regler HJ 200;GE;SP1
 1910208100;9998730015;;Fuehrungsrolle 11A-ELSCO;GE;SP1
 1910369613;9998740007;;Drahtseil 3x160 Blank;EU;SP5
 1910369082;9998740020;;Drahtseil 2mm Dieppa A59;GE;SP1
@@ -9220,7 +9220,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910208105;9999092059;;Seilrolle für Schiebetüre;EU Ticket;SP5
 1910208106;9999092069;;Seilrolle RD 42*8;EU;SP5
 1910369086;9999092095;;Kupplungsbolzen GR.1;GE;SP1
-1910364518;9999092099;;Abdeckung fuer Notentriegelung;GE;SP1
+1910364518;9999092099;;Abdeckung für Notentriegelung;GE;SP1
 1910208107;9999092110;;Seilspanner SE2/L/H;GE;SP1
 1910208108;9999092119;;Rolle mit Achse;AE;SP6
 1910208109;9999092225;;Rollenhebel mit Rolle;GE;SP1
@@ -9252,7 +9252,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910364008;9999322109;;Puffer Nr.10 1002-0;EU Ticket;SP5
 1910208119;9999322124;;Einlage 9,0/29x30x140;GE;SP1
 1910208120;9999322125;;Einlage 16/ 29x30x140;GE;SP1
-1910208121;9999322152;;Kettenreiter fuer Kette;AE;SP6
+1910208121;9999322152;;Kettenreiter für Kette;AE;SP6
 1910208122;9999322172;;Kopierwerk Trommel 300x222;EU;SP5
 1910364010;9999322187;;Gummistopfen TKSPN mit Loch;AE;SP6
 1910364012;9999322188;;Gummistopfen TKSPN ohne Loch;EU;SP5
@@ -9392,7 +9392,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910069119;unbekannt;;Riemen;EU;SP5
 1910073552;unbekannt;;ZB Zentralseil M2Z/M4TZ K8/S8;GE;SP2
 1910076581;unbekannt;;Gleitschuh elast. Einsatz D54,8X37,4X141;GE;SP1
-1910076984;unbekannt;;Schütz LC1D32MD 220VDC 15kW 1NC+1NO;GE;SP1
+1910076984;unbekannt;;Schütz LC1D32MD 220VDC 15kW 1NC+1NO;NE;SP1
 1910077685;unbekannt;;TeSys D Schütz-4P-230 V AC Spule;GE;SP1
 1910077697;unbekannt;;Schütz LC1D09MD;GE;SP1
 1910077714;unbekannt;;Schütz-3P(3 NO)-230 V AC Spule;EU;SP5
@@ -9622,7 +9622,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910363364;unbekannt;;ZB Schachtfahne 51-59;EU Ticket;SP5
 1910363396;unbekannt;;ZB Türblatt L D4 TB700-900;EU Ticket;SP5
 1910363397;unbekannt;;ZB Türblatt R D4 TB 700-900;EU Ticket;SP5
-1910363499;unbekannt;;Mutter fuer Gehaenge K5;GE;SP1
+1910363499;unbekannt;;Mutter für Gehänge K5;GE;SP1
 1910363501;unbekannt;;Dichtung für hinteres Flanschlager;;
 1910363542;unbekannt;;ZB Schachtfahne 21-30 510mm;EU Ticket;SP5
 1910363604;unbekannt;;Buchse 60x80x19;EU;SP5
@@ -9924,7 +9924,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910564102;unbekannt;;ZB Eprom MAX MF4 / MF4_0400;GE;SP3
 1910564166;unbekannt;;SI CANopen Modul;GE;SP1
 1910564202;unbekannt;;Seilrolle D540 x 240 Rohteil;GE;SP1
-1910564203;unbekannt;;ZB Leiterplatte MC3 Microcomputer ECOR;GE;SP1
+1910564203;65100009224_L;;ZB Leiterplatte MC3 Microcomputer ECOR;GE;SP1
 1910564204;unbekannt;;Leitung 4-polig SlimLop l=1500;GE;SP1
 1910564205;unbekannt;;ZB Leitung Schachtbus kompakt;EU;SP5
 1910564206;unbekannt;;ZB Leiterplatte VQC;EU;SP5
@@ -10583,7 +10583,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910671267;batch1+2 Tepper + Schweiz batch1;Hauer batch;Gummipuffer 39007084;GE;SP1
 1000253566;batch1+2 Tepper + Schweiz batch1;;HLB Liftbox;EU;SP5
 1910049221;batch1+2 Tepper + Schweiz batch1;;Kettenöl C1-150 (5 Liter);EU;SP5
-1910060462;batch1+2 Tepper + Schweiz batch1;;Türkontaktbrücke zu TK5;EU;SP5
+1910060462;batch1+2 Tepper + Schweiz batch1;;Türantrieb inkl. Motor VF08;EU;SP5
 1910178737;batch1+2 Tepper + Schweiz batch1;;Hochleistungsnagel X-P 20 B3 MX;EU;SP5
 1910178748;batch1+2 Tepper + Schweiz batch1;;Hochleistungsnagel X-P 24 B3 MX;EU;SP5
 1910565183;batch1+2 Tepper + Schweiz batch1;;Freq.Umr. VACON 5.5KW NXPTK5.5-400BE;EU;SP5
@@ -10670,7 +10670,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910671078;batch1+2 Tepper + Schweiz batch1;;Easy Alarm  EA8 DPX LMC70C Tastatur SW;EU;SP5
 1910671079;batch1+2 Tepper + Schweiz batch1;;FLUKE 177 Multimeter CAT III;GE;SP1
 1910671080;batch1+2 Tepper + Schweiz batch1;;Liftbox HLB 20;GE;SP1
-1910671081;batch1+2 Tepper + Schweiz batch1;;Tragseil HRS 10mm 9x19S 1570 U sZ;GE;SP1
+1910671081;batch1+2 Tepper + Schweiz batch1;;Aufzugseil HRS-1 10mm 9x19S PWRC 1570UsZ;GE;SP1
 1910671082;batch1+2 Tepper + Schweiz batch1;;Frequenzumrichter FB-10-D-400-82 o.Bw;GE;SP1
 1910671083;batch1+2 Tepper + Schweiz batch1;;Easy Alarm 8-DPX ohne Sprechstelle;EU;SP5
 1910671084;batch1+2 Tepper + Schweiz batch1;;MOD KIT Türantrieb für Meiller rechts;Z0;SP1
@@ -10719,7 +10719,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910671134;batch1+2 Tepper + Schweiz batch1;;Trennscheiben AC-D 125x1mm inox 22mm-B.;Z0;SP1
 1910671135;batch1+2 Tepper + Schweiz batch1;;Schild Auf-Ab im Stirnsockel/Schlüssels.;Z0;SP1
 1910671136;batch1+2 Tepper + Schweiz batch1;;FÜHRUNGSSCHUHEINLAGE 2116 U Schiene 16mm;Z0;SP1
-1910671137;batch1+2 Tepper + Schweiz batch1;;RC-Glied RC LAD4 RCU 110-250 V;AE;SP6
+1910671137;batch1+2 Tepper + Schweiz batch1;;RC-Glied RC LAD4 RCU 110-250 V;EU;SP5
 1910671268;batch1+2 Tepper + Schweiz batch1;;tke Aufzüge set Lift8 3G;EU;SP5
 1910671269;batch1+2 Tepper + Schweiz batch1;;Umrichter 9114LB;GE;SP1
 1000265218;neuer Werbeartikel;;TKE Lanyard - Umhängeband;GE;SP1
@@ -10975,7 +10975,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1000266889;6251 000 0069;;Treibscheibe BG02C D240 Rohteil;GE;SP1
 1000266890;6145 000 9208;;Bremshebel DAB530 D65x27 Rohteil;GE;SP1
 1000266891;6254 000 0004;;Treibscheibe D320 PMC170 Rohteil;GE;SP1
-1000266892;4004246;;Treibscheibe D450x150;AE;SP5
+1000266892;4004246;;Treibscheibe D450x150;AE;SP6
 1000266893;6251 000 0002;;Treibscheibe wwMRL BG-01 Rohteil;GE;SP1
 1000266894;4006736;;Treibscheibe D590x150;GE;SP1
 1000266895;4006406;;Treibscheibe D640x150;GE;SP1
@@ -11257,7 +11257,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910165111;;EOX Spare Part;WD731 FAHRSCHACHTBUS-KABELBAUM L=3,5M;GE;SP1
 1910165143;;EOX Spare Part;WD732 SCHACHTBUS-STOCKWERK L=4M;GE;SP1
 1910521905;;EOX Spare Part;CBB CMC4+ SUMMERKARTE;GE;SP1
-1910700521;;;ANZEIGE VB-02 EN81-70 NOTRUF GN/YE;GE;SP1
+1910700521;;;Anzeige VB-02 EN81-70 Notruf GN/YE;GE;SP1
 8000730661;;;PWB  - Standard;GE;SP1
 8001413505;;EOX Spare Part;EASYGATE IP-MODUL 5023001 TKSNI;GE;SP1
 8001615314;;;KIT MAX FUSION PAKET VODAFONE;GE;SP1
@@ -11430,11 +11430,11 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1000271125;8850822316;;Aufkleber S24 Tepper;GE;SP1
 1000271127;4004256;;Treibscheibe D540x150 Rohteil;AE;SP6
 1910007514;;;Anschlusskarte Kabine MCI-E Kunde;AE;SP6
-1910046628;;;Display IP-7 - CMC4;AE;SP6
+1910046628;;;Display IP-7 - CMC4;GE;SP1
 1910046629;;;UBA2-Platine CMC4;AE;SP6
 1910046630;;;LADEPLATINEN UCC2 - CMC4;EU;SP5
 1910046635;;;LADEPLATINEN UBV - CMC4;GE;SP1
-1910046636;;;BPP + CMC4 BOARD;GE;SP1
+1910046636;;;BPP + CMC4 PLATINE;GE;SP1
 1910046637;;;LADEPLATINEN UCV - CMC4;GE;SP1
 1910046686;;;Türantrieb TK-DOD CMC4+;GE;SP1
 1910046689;;;Schlüsselschalter BI CMC4;GE;SP1
@@ -11445,7 +11445,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910046711;;;Gleitschuh ECD;GE;SP1
 1910046712;;;Untere Türrolle EDO-15;GE;SP1
 1910046719;;;CAM FOR LOCKING STANDARD EDO-15LH;GE;SP1
-1910047089;;;SCHÜTZ 3PF+(1O+1F) 18A 48V DC;AE;SP6
+1910047089;;;SCHÜTZ 3PF+(1O+1F) 18A 48V DC;EU;SP5
 1910047102;;;SCHÜTZ 3P+O 12A 230VAC FEDER;AE;SP6
 1910047325;;;Gleitschuh 16mm Belag 16,3 mm T217;GE;SP1
 1910048146;;;Rolle D60 mit Achse;AE;SP6
@@ -11666,7 +11666,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1000270277;;;Schütz 3‑polig (3NO), Spule 230 V AC 50/;GE;SP1
 1000270279;;;Steuerrelais CA2KN22M7 220 V AC, 2NC + 2;GE;SP1
 1000270282;;;Elektrokontaktsatz 60 mm;GE;SP1
-1000270283;;;Hilfsschalter CA2SK20P7 230 V AC, 2NO;GE;SP1
+1000270283;;;Hilfsschalter CA2SK20P7 230 V AC, 2NO;NE;SP1
 1000270285;;;Lüfter 120 x 120 EBMPAPST 4890N;GE;SP1
 1000270306;;;Relais Zelio RXM4AB1E7 48VAC 4W 6A;GE;SP1
 1000270308;;;Tastatur für Rekoba 1;GE;SP1
@@ -11686,75 +11686,75 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910164590;;;Projektqualität & Reklamationssvc.;;
 1910700433;0099873150;;IC DIG SMD RTC72423;;SP6
 1910700497;99500002150;;Spannungsregler SMD adj. 5A;;SP6
-1910775232;;;Rollenführung RFGK 2, Rollen gedämpft;GE;SP1
-1910775233;;;Aufsetzpuffer H12, ø40 x 120 mm;GE;SP1
-1910775234;;;Rolle VAL ø200/15 x 44/38 mm VU 80° Alu;GE;SP1
-1910775235;8850003239;;Rolle VSL ø100/M16 x 34/18 mm VU 80°/St.;GE;SP1
-1910775236;;;Rolle VAL ø150/20 x 30 mm VU 93°/Al.;GE;SP1
-1910775237;;;"Aufsetzpuffer D4 ø140 x 120 mm ""Thyssen""";GE;SP1
-1910775238;;;Puffer-Distanzstück ø140 x 126 mm;GE;SP1
-1910775239;;;Türlaufrolle POM ø70/61,5/10 x 17 mm;GE;SP1
-1910775240;;;Rollenführung GG 4 für Gegengewicht;GE;SP1
-1910775241;;;Aufsetzpuffer D7, ø165 x 160 mm;GE;SP1
-1910775242;;;Pufferstütze Größe 5, Höhe 1005-1405 mm;GE;SP1
-1910775243;;;Türführung PE 20 x 20 x 30 mm;GE;SP1
-1910775244;;;Aufsetzpuffer D2-85, ø100 x 80 mm;GE;SP1
-1910775245;;;Riegelrolle VU 65°, ø39/29/19 x 32 mm;GE;SP1
-1910775246;;;Rollenführung ETN-GG 2 für Gegengewicht;GE;SP1
-1910775247;;;Rolle VAL ø180/M24 x 40/35 mm VU 93° Alu;GE;SP1
-1910775248;;;Rollenführung ETN-GG1 für Gegengewicht;GE;SP1
-1910775249;;;Rolle VSL ø100/16,1 x 34/18 mm VU 80°/St;GE;SP1
-1910775250;;;"Aufsetzpuffer D4 ø140 x 210 mm ""Thyssen""";GE;SP1
-1910775251;;;Aufsetzpuffer D5, ø165 x 80 mm;GE;SP1
-1910775252;;;Rolle VSL ø125/M20 x 30 mm VU 93°/St.;GE;SP1
-1910775253;;;Rolle VSL ø128/35 x 24/19 mm VU 80°/St.;GE;SP1
-1910775254;;;Rolle VAL ø125/M16 x 30 mm VU 93° Alu;GE;SP1
-1910775255;;;Rolle VSL ø125/35 x 22/12 mm VU 93°/St.;GE;SP1
-1910775256;;;Rollenführung GGW 4, Winkelausführung;GE;SP1
-1910775257;;;Türführung PE 29 x 16,5 x 7,5 mm;GE;SP1
-1910775258;;;Puffer-Distanzstück ø140 x 120 mm;GE;SP1
-1910775259;8850005420;;Aufsetzpuffer EN 17, ø125 x 200 mm;GE;SP1
-1910775260;;;Puffer-Distanzstück ø165 x 80 mm;GE;SP1
-1910775261;;;Rolle VSL ø120/17 x 30 mm VU 93°/St.;GE;SP1
-1910775262;;;Türsupport, gekröpft, 109 x 60 x 20/4 mm;GE;SP1
-1910775263;;;Rolle VAL ø100/20 x 25 mm VU 80° Alu;GE;SP1
-1910775264;;;Rolle VSL ø100/20 x 34/18 mm VU 80°/St.;GE;SP1
-1910775265;;;Rolle VAL ø200/20 x 30 mm VU 80°/Al.;GE;SP1
-1910775266;;;Rollenführung GGW 2, Winkelausführung;GE;SP1
-1910775267;;;Aufsetzpuffer D6, ø220 x 80 mm;GE;SP1
-1910775268;;;Türlaufrolle PA6 ø54/48/M10 x 17,5mm;GE;SP1
-1910775269;;;Kupplungs- / Seilfederpuffer ø50/21 x 50;GE;SP1
-1910775270;;;Aufsetzpuffer D3-85, ø125 x 80 mm;GE;SP1
-1910775271;;;Türlaufrolle Stahl ø70/63,5/20 x 17,5/14;GE;SP1
-1910775272;;;Rolle VSL ø123/20 x 32/26 mm VU 93°/St.;GE;SP1
-1910775273;;;Aufsetzpuffer EN 18, ø165 x 80 mm;GE;SP1
-1910775274;;;Aufsetzpuffer D7, ø165 x 160 mm;GE;SP1
-1910775275;;;Einlage EM 16 PEC, für HSM + WSM;GE;SP1
-1910775277;;;Aufsetzpuffer EN 15, ø125 x 150 mm;GE;SP1
-1910775278;;;Rolle VAL ø83/12 x 24/12 mm VU 80° Alu;GE;SP1
-1910775279;;;Türlaufrolle VSL ø70/63,5/20 x 17,5 mm;GE;SP1
-1910775280;;;Türsupport, gerade, 86 x 40 x 4 mm;GE;SP1
-1910775281;;;Seilrolle POM ø65/57/15 x 14,5 mm;GE;SP1
-1910775282;;;Rolle VSL ø60/17 x 18 mm VU 93°/St.;GE;SP1
-1910775283;;;Türführung 134/100 x 18/11 x 41 mm;GE;SP1
-1910775284;;;Einlage EM 16 PE, für HSM + WSM;GE;SP1
-1910775285;;;Rolle VSL ø60/17 x 18 mm VU 65°/St.;GE;SP1
-1910775286;;;Aufsetzpuffer D3, ø125 x 80 mm;GE;SP1
-1910775287;;;Türführung 100 x 34 x 7 mm St-PE;GE;SP1
-1910775288;;;Aufsetzpuffer D2, ø100 x 80 mm;GE;SP1
-1910775289;;;Türlaufrolle VSL ø59,6/M8 x 13 mm VU 96°;GE;SP1
-1910775290;;;Seilrolle PA6G ø62/56/12 x 15/10 mm;GE;SP1
-1910775291;;;Türlaufrolle VSL ø59,6/8,5 x 13 mm VU96°;GE;SP1
-1910775292;;;Aufsetzpuffer D2-85, ø 100 x 80 mm;GE;SP1
-1910775293;;;Aufsetzpuffer D4, ø140 x 80 mm;GE;SP1
-1910775294;;;Türlaufrolle POM ø76/69/M6 x 14,5 mm;GE;SP1
+1910775232;;;Rollenführung RFGK 2, Rollen gedämpft;NE;SP1
+1910775233;;;Aufsetzpuffer H12, ø40 x 120 mm;NE;SP1
+1910775234;;;Rolle VAL ø200/15 x 44/38 mm VU 80° Alu;NE;SP1
+1910775235;8850003239;;Rolle VSL ø100/M16 x 34/18 mm VU 80°/St.;NE;SP1
+1910775236;;;Rolle VAL ø150/20 x 30 mm VU 93°/Al.;NE;SP1
+1910775237;;;"Aufsetzpuffer D4 ø140 x 120 mm ""Thyssen""";NE;SP1
+1910775238;;;Puffer-Distanzstück ø140 x 126 mm;NE;SP1
+1910775239;;;Türlaufrolle POM ø70/61,5/10 x 17 mm;NE;SP1
+1910775240;;;Rollenführung GG 4 für Gegengewicht;NE;SP1
+1910775241;;;Aufsetzpuffer D7, ø165 x 160 mm;NE;SP1
+1910775242;;;Pufferstütze Größe 5, Höhe 1005-1405 mm;NE;SP1
+1910775243;;;Türführung PE 20 x 20 x 30 mm;NE;SP1
+1910775244;;;Aufsetzpuffer D2-85, ø100 x 80 mm;NE;SP1
+1910775245;;;Riegelrolle VU 65°, ø39/29/19 x 32 mm;NE;SP1
+1910775246;;;Rollenführung ETN-GG 2 für Gegengewicht;NE;SP1
+1910775247;;;Rolle VAL ø180/M24 x 40/35 mm VU 93° Alu;NE;SP1
+1910775248;;;Rollenführung ETN-GG1 für Gegengewicht;NE;SP1
+1910775249;;;Rolle VSL ø100/16,1 x 34/18 mm VU 80°/St;NE;SP1
+1910775250;;;"Aufsetzpuffer D4 ø140 x 210 mm ""Thyssen""";NE;SP1
+1910775251;;;Aufsetzpuffer D5, ø165 x 80 mm;NE;SP1
+1910775252;;;Rolle VSL ø125/M20 x 30 mm VU 93°/St.;NE;SP1
+1910775253;;;Rolle VSL ø128/35 x 24/19 mm VU 80°/St.;NE;SP1
+1910775254;;;Rolle VAL ø125/M16 x 30 mm VU 93° Alu;NE;SP1
+1910775255;;;Rolle VSL ø125/35 x 22/12 mm VU 93°/St.;NE;SP1
+1910775256;;;Rollenführung GGW 4, Winkelausführung;NE;SP1
+1910775257;;;Türführung PE 29 x 16,5 x 7,5 mm;NE;SP1
+1910775258;;;Puffer-Distanzstück ø140 x 120 mm;NE;SP1
+1910775259;8850005420;;Aufsetzpuffer EN 17, ø125 x 200 mm;NE;SP1
+1910775260;;;Puffer-Distanzstück ø165 x 80 mm;NE;SP1
+1910775261;;;Rolle VSL ø120/17 x 30 mm VU 93°/St.;NE;SP1
+1910775262;;;Türsupport, gekröpft, 109 x 60 x 20/4 mm;NE;SP1
+1910775263;;;Rolle VAL ø100/20 x 25 mm VU 80° Alu;NE;SP1
+1910775264;;;Rolle VSL ø100/20 x 34/18 mm VU 80°/St.;NE;SP1
+1910775265;;;Rolle VAL ø200/20 x 30 mm VU 80°/Al.;NE;SP1
+1910775266;;;Rollenführung GGW 2, Winkelausführung;NE;SP1
+1910775267;;;Aufsetzpuffer D6, ø220 x 80 mm;NE;SP1
+1910775268;;;Türlaufrolle PA6 ø54/48/M10 x 17,5mm;NE;SP1
+1910775269;;;Kupplungs- / Seilfederpuffer ø50/21 x 50;NE;SP1
+1910775270;;;Aufsetzpuffer D3-85, ø125 x 80 mm;NE;SP1
+1910775271;;;Türlaufrolle Stahl ø70/63,5/20 x 17,5/14;NE;SP1
+1910775272;;;Rolle VSL ø123/20 x 32/26 mm VU 93°/St.;NE;SP1
+1910775273;;;Aufsetzpuffer EN 18, ø165 x 80 mm;NE;SP1
+1910775274;;;Aufsetzpuffer D7, ø165 x 160 mm;NE;SP1
+1910775275;;;Einlage EM 16 PEC, für HSM + WSM;NE;SP1
+1910775277;;;Aufsetzpuffer EN 15, ø125 x 150 mm;NE;SP1
+1910775278;;;Rolle VAL ø83/12 x 24/12 mm VU 80° Alu;NE;SP1
+1910775279;;;Türlaufrolle VSL ø70/63,5/20 x 17,5 mm;NE;SP1
+1910775280;;;Türsupport, gerade, 86 x 40 x 4 mm;NE;SP1
+1910775281;;;Seilrolle POM ø65/57/15 x 14,5 mm;NE;SP1
+1910775282;;;Rolle VSL ø60/17 x 18 mm VU 93°/St.;NE;SP1
+1910775283;;;Türführung 134/100 x 18/11 x 41 mm;NE;SP1
+1910775284;;;Einlage EM 16 PE, für HSM + WSM;NE;SP1
+1910775285;;;Rolle VSL ø60/17 x 18 mm VU 65°/St.;NE;SP1
+1910775286;;;Aufsetzpuffer D3, ø125 x 80 mm;NE;SP1
+1910775287;;;Türführung 100 x 34 x 7 mm St-PE;NE;SP1
+1910775288;;;Aufsetzpuffer D2, ø100 x 80 mm;NE;SP1
+1910775289;;;Türlaufrolle VSL ø59,6/M8 x 13 mm VU 96°;NE;SP1
+1910775290;;;Seilrolle PA6G ø62/56/12 x 15/10 mm;NE;SP1
+1910775291;;;Türlaufrolle VSL ø59,6/8,5 x 13 mm VU96°;NE;SP1
+1910775292;;;Aufsetzpuffer D2-85, ø 100 x 80 mm;NE;SP1
+1910775293;;;Aufsetzpuffer D4, ø140 x 80 mm;NE;SP1
+1910775294;;;Türlaufrolle POM ø76/69/M6 x 14,5 mm;NE;SP1
 1910776864;;;Notentriegelungsschlüssel PA6.6 110mm;Z0;SP1
 1910776865;;;Schachttür-Winkelsatz Typ 1W, 3 St.;Z0;SP1
 1910776866;;;Schachttür-Winkelsatz Typ V5, 3 St.;Z0;SP1
 1910776867;;;Befestigungswinkelsatz Typ W, 5 St.;Z0;SP1
 1910776868;;;Türblattführung PLUS AGH-44;Z0;SP1
 1910776869;;;Türblattführung BASIC AGH-78;Z0;SP1
-1910776870;;;Türblattführung BASIC AGH-AU;GE;SP1
+1910776870;;;Türblattführung BASIC AGH-AU;NE;SP1
 1910776871;;;Steckverbinder Anytek 4-polig, 5mm;Z0;SP1
 1910776872;8850007287;;Gummipuffer mit Buchse;Z0;SP1
 1910776873;;;Untere Türblattführung Compact VF;Z0;SP1
@@ -11764,7 +11764,7 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910776877;;;Kontaktsatz 50mm EDC-61L/DCA-F3;Z0;SP1
 1910776878;;;Rolle PFR-24 Typ C Ø48, Achse 23mm;Z0;SP1
 1910776879;;;Türblattführung LUVOCOM, RAL9005;Z0;SP1
-1910776880;;;Türblattführung PGH-50 PLUS RAL9005;GE;SP1
+1910776880;;;Türblattführung PGH-50 PLUS RAL9005;NE;SP1
 1910776881;;;Alu-Schwellenergänzung PL800 L799mm;Z0;SP1
 1910776882;;;Gummianschlag Compact/Compact VF;Z0;SP1
 1910776883;;;Druckfeder 0,8x9,1x24mm, verzinkt;Z0;SP1
@@ -11844,16 +11844,16 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910566839;;;Mikrofon DOT DB2 Standard Alarm;GE;SP1
 1910566976;;;;GE;SP1
 1910567150;;;;GE;SP1
-1910784643;;;Schütz 3P 1S 1Ö 18A 230V AC;GE;SP1
-1910784644;;;Schütz 3P 1S 1Ö 80A 24V DC;GE;SP1
-1910784645;;;Schütz 3P 1Ö 6A 24V DC;GE;SP1
-1910784646;;;RC-Glied LC1D40-95 110-250V;GE;SP1
-1910784647;;;Schütz 3P 1Ö 6A 48V AC;GE;SP1
-1910784648;;;Wendeschütz 3P 1Ö 6A 110V AC;GE;SP1
-1910784649;;;Schütz 3P 1Ö 6A 110V AC;GE;SP1
-1910784650;;;Entstörglied 110-250V AC/DC;GE;SP1
-1910784651;;;Leistungsschütz LC1D 3p, 1S+1Ö 40A;GE;SP1
-1910784652;;;Leistungsschütz LC1D 3p, 1S+1Ö 50A;GE;SP1
+1910784643;;;Schütz 3P 1S 1Ö 18A 230V AC;NE;SP1
+1910784644;;;Schütz 3P 1S 1Ö 80A 24V DC;NE;SP1
+1910784645;;;Schütz 3P 1Ö 6A 24V DC;NE;SP1
+1910784646;;;RC-Glied LC1D40-95 110-250V;NE;SP1
+1910784647;;;Schütz 3P 1Ö 6A 48V AC;NE;SP1
+1910784648;;;Wendeschütz 3P 1Ö 6A 110V AC;NE;SP1
+1910784649;;;Schütz 3P 1Ö 6A 110V AC;NE;SP1
+1910784650;;;Entstörglied 110-250V AC/DC;NE;SP1
+1910784651;;;Leistungsschütz LC1D 3p, 1S+1Ö 40A;NE;SP1
+1910784652;;;Leistungsschütz LC1D 3p, 1S+1Ö 50A;NE;SP1
 8001332157;62330006969;;Seilschutzbuegel TW130 D640;GE;SP3
 8001332260;65310009231;;Motor DTE132M005 11,2 340 00;GE;SP4
 1000200117;;;Schleppkettensatz EDO-15;GE;SP1
@@ -11883,3 +11883,14 @@ P1E Nummer;P89 Nummer;P89 Alternativ;Material Kurztext;Material Status;Disponent
 1910567005;;;"Punkttaster DB1 Edelstahl schwarz ""2""";GE;SP1
 1910567331;;;Abdeckung BP-23, 2 Taster;GE;SP1
 1910568056;;;Gleichrichterplatine PRV-2P-TKE für CMC-;GE;SP1
+1000275601;2200869;;Zahnriemen 5MR 25;GE;SP1
+1000276079;99500011180;;IC SMD SRAM 1Mbit 128Kx8 70ns sTSOP32;GE;SP1
+1910054636;8850003403;;Türsupport, Laufrolle, QKS9/10 Türen Ø75;Z0;SP1
+1910165638;;;Eurokey STD Kit LOP An/Aus Schalter;Z0;SP1
+1910495764;;;Satz Türblattführungen Typ. 01/C - 11/RL;Z0;SP1
+1910565509;;;Hakenriegel komplett Typ 11/41 Rechts;Z0;SP1
+1910567630;;;Zahnriemen für Midi/Supra 25 mm;Z0;SP1
+1910759294;;;LAUFRL.C144AAMP (OHNE EXZENTER);Z0;SP1
+1910759470;;;SCHALT.ENDSCHALT.TI2-U1Z W ISOLIERSTOFF;Z0;SP1
+8001332262;3213000031;;ZB Motor DTE140S/L;GE;SP4
+8001414707;5611850;;Wellendichtring A 100x130x12;;SP1
